@@ -10,6 +10,8 @@ the secure boot architecture is meant to work on i.MX6UL/i.MX6ULL/i.MX6ULZ
 parts with Silicon Revision 1.2 or greater, implemented on Part Numbers (P/N)
 with revision "AB" or greater.
 
+Also note that a vulnerability exists which allows [DCD and CSF tampering](https://research.nccgroup.com/2022/10/03/shining-new-light-on-an-old-rom-vulnerability/) to bypass Secure Boot when the HABv4 API is used at runtime and without specific mitigations. This vulnerability has no impact on the USB armory standard bootloaders (U-Boot and armory-boot, which do not use the HABv4 API), however care must be taken in custom configurations.
+
 ### Disclaimer
 
 > :warning: :lock: enabling secure boot functionality on the USB armory SoC, unlike
