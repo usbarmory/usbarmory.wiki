@@ -12,6 +12,8 @@ with revision "AB" or greater.
 
 Also note that a vulnerability exists which allows [DCD and CSF tampering](https://research.nccgroup.com/2022/10/03/shining-new-light-on-an-old-rom-vulnerability/) to bypass Secure Boot when the HABv4 API is used at runtime and without specific mitigations. This vulnerability has no impact on the USB armory standard bootloaders (U-Boot and armory-boot, which do not use the HABv4 API), however care must be taken in custom configurations.
 
+> :warning: [CVE-2022-45163](https://research.nccgroup.com/2022/11/17/cve-2022-45163/) is currently under [evaluation](https://twitter.com/AndreaBarisani/status/1593379322357751810?s=20&t=nG7hf5nfkGtNkuyM6kzT1g)
+
 ### Disclaimer
 
 > :warning: :lock: enabling secure boot functionality on the USB armory SoC, unlike
