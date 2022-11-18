@@ -1,4 +1,4 @@
-### Security information
+## Security information
 
 The USB armory Mk II is produced with up to date hardware and firmware to
 address all known security issues, nonetheless the following security
@@ -21,7 +21,7 @@ specific mitigations. This vulnerability has no impact on the USB armory
 standard bootloaders (U-Boot and armory-boot, which do not use the HABv4 API),
 however care must be taken in custom configurations.
 
-#### `SDP_READ_DISABLE` fuse bypass (CVE-2022-45163)
+#### SDP_READ_DISABLE fuse bypass (CVE-2022-45163)
 
 A vulnerability exists which allows
 [single DDR memory bit reads](https://research.nccgroup.com/2022/11/17/cve-2022-45163)
@@ -34,7 +34,7 @@ booted units, due to the extremely limited data throughput of the attack.
 Nonetheless, for threat models where this attack is a concern, it is
 recommended to mitigate it by blowing the `SDP_DISABLE` fuse.
 
-### Disclaimer
+## Disclaimer
 
 > :warning: :lock: enabling secure boot functionality on the USB armory SoC, unlike
 similar features on modern PCs, is an **irreversible** action that
@@ -46,7 +46,7 @@ feature, not a bug.
 The activation and use of the secure boot functionality is therefore **at your
 own risk** and must be approached with care.
 
-### Introduction
+## Introduction
 
 The pre-requisites of an effective secure booted environment are the following:
 
@@ -68,13 +68,13 @@ code, or encrypted disk unlock, is out of scope of this guide.
 
 The following instructions apply identically to variants i.MX6ULL and i.MX6ULZ.
 
-### Prerequisites
+## Prerequisites
 
 * [Go](https://golang.org/) >= 1.16 to install [crucible](https://github.com/usbarmory/crucible)
 * [signify](https://man.openbsd.org/signify) (sometimes packaged as
 `signify-openbsd`) or [minisign](https://jedisct1.github.io/minisign/) to sign bootloader configuration.
 
-### Setting up the secure boot PKI infrastructure
+## Setting up the secure boot PKI infrastructure
 
 The PKI infrastructure, following NXP conventions, requires the following 
 certificates:
@@ -150,7 +150,7 @@ hexdump -C ${HAB_KEYS}/SRK_1_2_3_4_fuse.bin
 00000010  ee ff aa bb cc dd ee ff  aa bb cc dd ee ff aa bb  |................|
 ```
 
-### Compiling and installing the bootloader
+## Compiling and installing the bootloader
 
 [armory-boot](https://github.com/usbarmory/armory-boot) is a minimal
 primary boot loader which allows starting Linux kernel images with authenticated
@@ -197,7 +197,7 @@ Specifically the armory-boot [Secure Boot documentation](https://github.com/usba
 illustrates how to maintain the chain of trust with authenticated bootloader
 configuration, ensuring target Linux kernel authentication.
 
-### Fusing the SRK table hash
+## Fusing the SRK table hash
 
 The One-Time-Programmable (OTP) fuses are stored in the SoC fuse array which is
 accessed via the On-Chip OTP Controller (`OCOTP_CTRL`). See Table 5-9 of the
@@ -261,7 +261,7 @@ crucible -m IMX6UL -r 1 -b 2 -e big blow SRK_LOCK 1
 crucible -s -m IMX6UL -r 1 -b 2 read SRK_LOCK
 ```
 
-### Activating HAB
+## Activating HAB
 
 Only if you are confident that you can correctly generate signed bootloader
 images, the SoC can be placed in Closed Security Configuration.
@@ -337,7 +337,7 @@ crucible -m IMX6UL -r 1 -b 2 -e big blow UART_SERIAL_DOWNLOAD_DISABLE 1
 The USB armory will now refuse to run bootloader images not correctly signed
 with keys corresponding to the fused hashes.
 
-### Verifying HAB configuration (i.MX6ULL/i.MX6ULZ)
+## Verifying HAB configuration (i.MX6ULL/i.MX6ULZ)
 
 After rebooting the USB armory, the security state can be verified by checking
 the [mxs-dcp driver](https://github.com/usbarmory/mxs-dcp) log
@@ -360,7 +360,7 @@ message which should read:
 caam_keyblob: Trusted State detected
 ```
 
-### Revoking keys
+## Revoking keys
 
 Each of the first 3 Super Root Keys (SRK) (corresponding to index 1-3 passed to
 `habtool`) can be revoked on a single unit, this is useful to prevent
@@ -378,7 +378,7 @@ to `SRK_REVOKE` bit 2):
 crucible -m IMX6UL -r 1 -b 2 -e big blow OCOTP_SRK_REVOKE 0b100
 ```
 
-### Libraries
+## Libraries
 
 The following Go packages are provided to aid programmatic integration:
 
@@ -388,6 +388,6 @@ The following Go packages are provided to aid programmatic integration:
 
 * The [ocotp package](https://pkg.go.dev/github.com/usbarmory/tamago/soc/nxp/ocotp) implements a driver for the NXP On-Chip OTP Controller (OCOTP_CTRL) to interface with on-chip fuses, including write operation. This package is only meant to be used with `GOOS=tamago GOARCH=arm` as supported by the [TamaGo framework](https://github.com/usbarmory/tamago).
 
-### External documentation
+## External documentation
 
 * [i.MX6 Secure Boot Application Note](http://cache.nxp.com/files/32bit/doc/app_note/AN4581.pdf)
