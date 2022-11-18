@@ -5,14 +5,34 @@ address all known security issues, nonetheless the following security
 information is highlighted for anyone that wants to apply these instructions on
 other hardware based on i.MX6UL P/Ns.
 
+#### HABv4 bypass (CVE-2017-7932, CVE-2017-7936)
+
 To address the [HABv4 security advisory](https://github.com/usbarmory/usbarmory/blob/master/software/secure_boot/Security_Advisory-Ref_QBVR2017-0001.txt),
 the secure boot architecture is meant to work on i.MX6UL/i.MX6ULL/i.MX6ULZ
 parts with Silicon Revision 1.2 or greater, implemented on Part Numbers (P/N)
-with revision "AB" or greater.
+with revision "AB" or greater (mounted on all USB armory Mk II units)
 
-Also note that a vulnerability exists which allows [DCD and CSF tampering](https://research.nccgroup.com/2022/10/03/shining-new-light-on-an-old-rom-vulnerability/) to bypass Secure Boot when the HABv4 API is used at runtime and without specific mitigations. This vulnerability has no impact on the USB armory standard bootloaders (U-Boot and armory-boot, which do not use the HABv4 API), however care must be taken in custom configurations.
+#### DCD and CSF tampering
 
-> :warning: [CVE-2022-45163](https://research.nccgroup.com/2022/11/17/cve-2022-45163/) is currently under [evaluation](https://twitter.com/AndreaBarisani/status/1593379322357751810?s=20&t=nG7hf5nfkGtNkuyM6kzT1g)
+A vulnerability exists which allows [DCD and CSF
+tampering](https://research.nccgroup.com/2022/10/03/shining-new-light-on-an-old-rom-vulnerability/)
+to bypass Secure Boot when the HABv4 API is used at runtime and without
+specific mitigations. This vulnerability has no impact on the USB armory
+standard bootloaders (U-Boot and armory-boot, which do not use the HABv4 API),
+however care must be taken in custom configurations.
+
+#### `SDP_READ_DISABLE` fuse bypass (CVE-2022-45163)
+
+A vulnerability exists which allows
+[single DDR memory bit reads](https://research.nccgroup.com/2022/11/17/cve-2022-45163)
+at each boot through the
+[USB SDP interface](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II)#serial-download-protocol-sdp).
+
+This vulnerability has a severe barrier for practical exploitation on secure
+booted units, due to the extremely limited data throughput of the attack.
+
+Nonetheless, for threat models where this attack is a concern, it is
+recommended to mitigate it by blowing the `SDP_DISABLE` fuse.
 
 ### Disclaimer
 
@@ -307,6 +327,11 @@ crucible -m IMX6UL -r 1 -b 2 -e big blow KTE 1
 #  * disable SDP over UART (IMX6ULRM 8.9, p305)
 crucible -m IMX6UL -r 1 -b 2 -e big blow SDP_READ_DISABLE 1
 crucible -m IMX6UL -r 1 -b 2 -e big blow UART_SERIAL_DOWNLOAD_DISABLE 1
+
+# To mitigate CVE-2022-45163 (see _Security information_ section of this wiki)
+# consider disabling SDP completely.
+#
+# crucible -m IMX6UL -r 1 -b 2 -e big blow SDP_DISABLE 1
 ```
 
 The USB armory will now refuse to run bootloader images not correctly signed
