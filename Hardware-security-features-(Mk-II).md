@@ -42,7 +42,7 @@ provided by the dedicated RNGB block.
 
 The RNGB driver is included and operational in modern Linux kernels, once
 loaded it enables the component within Linux hw_random framework (see
-`/dev/hwrng` and `rng-tools`).
+`/dev/hwrng` and `rng-tools`). A TamaGo driver is also [available](https://github.com/usbarmory/tamago/tree/master/soc/nxp/rngb).
 
 ## Data Co-Processor (DCP) - i.MX6ULZ
 
@@ -51,7 +51,7 @@ encryption and hashing functions typically used for security functions."
 
 The DCP module driver is included and operational in modern Linux kernels, once
 loaded it exposes its algorithms through the Crypto API interface (see
-`/proc/crypto`).
+`/proc/crypto`). A TamaGo driver is also [available](https://github.com/usbarmory/tamago/tree/master/soc/nxp/dcp).
 
 ## Cryptographic accelerator and assurance module (CAAM) - i.MX6UL
 
@@ -62,7 +62,7 @@ implements a Secure Memory mechanism."
 
 The CAAM accelerator driver is included and operational in modern Linux
 kernels, once loaded it exposes its algorithms through the Crypto API interface
-(see `/proc/crypto`).
+(see `/proc/crypto`). A TamaGo driver is also [available](https://github.com/usbarmory/tamago/tree/master/soc/nxp/caam).
 
 ## Secure Non-Volatile Storage (SNVS)
 
@@ -78,6 +78,9 @@ the Secure Non-Volatile Storage (SNVS) companion block.
 A Linux kernel driver for the DCP (i.MX6ULZ), which takes advantage of the
 OTPMK released by the SNVS, is available at
 [https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp).
+The TamaGo driver also
+[supports](https://github.com/usbarmory/tamago/blob/master/soc/nxp/dcp/key.go)
+the OTPMK for key derivation.
 
 A Linux kernel driver for the CAAM (i.MX6UL), which takes advantage of the
 OTPMK released by the SNVS, is available at
@@ -89,12 +92,15 @@ The BEE is included only in boards mounting the i.MX6UL SoC, it supports
 on-the-fly (OTF) AES-128 (ECB or CTR) encryption/decryption on the AXI bus,
 allowing OTF DRAM encryption.
 
+A TamaGo driver is also [available](https://github.com/usbarmory/tamago/tree/master/soc/nxp/bee).
+
 ## ARM® TrustZone®
 
 The i.MX6 SoC family features an [ARM® TrustZone®](http://www.arm.com/products/processors/technologies/trustzone/)
 implementation in its CPU core as well as its internal peripherals.
 
-A reference implementation of ARM® TrustZone® on the USB armory Mk II can be found in WithSecure own [GoTEE](https://github.com/usbarmory/GoTEE) framework.
+A reference implementation of ARM® TrustZone® on the USB armory Mk II can be
+found in WithSecure own [GoTEE](https://github.com/usbarmory/GoTEE) framework.
 
 # External secure elements
 
