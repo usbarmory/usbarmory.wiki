@@ -75,7 +75,7 @@ OTPMK released by the SNVS, is available at
 [https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp).
 
 The TamaGo driver also supports the OTPMK for
-[key derivation](https://github.com/usbarmory/tamago/blob/master/soc/nxp/dcp/key.go)
+[key derivation](https://github.com/usbarmory/tamago/blob/master/soc/nxp/dcp/key.go).
 
 A Linux kernel driver for the CAAM (i.MX6UL), which takes advantage of the
 OTPMK released by the SNVS, is available at
