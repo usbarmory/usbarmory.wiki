@@ -22,11 +22,11 @@ legislation:
 References to the relevant harmonised standards used or references to the other
 technical specifications in relation to which conformity is declared:
 
-* EN 300 328  Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz ISM band and using wide band modulation techniques; Harmonised Standard covering the essential requirements of article 3.2 of Directive 2014/53/EU 
+* EN 300 328 Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz ISM band and using wide band modulation techniques; Harmonised Standard covering the essential requirements of article 3.2 of Directive 2014/53/EU 
 * EN 301 489-1 Electromagnetic compatibility and Radio spectrum Matters (ERM); ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 1: Common technical requirements
-* EN 301 489-17  Electromagnetic compatibility and Radio spectrum Matters (ERM); ElectroMagnetic Compatibility (EMC) standard for radio equipment; Part 17: Specific conditions for Broadband DataTransmission Systems
+* EN 301 489-17 Electromagnetic compatibility and Radio spectrum Matters (ERM); ElectroMagnetic Compatibility (EMC) standard for radio equipment; Part 17: Specific conditions for Broadband DataTransmission Systems
 * EN/IEC 62368-1 Audio/video, information and communication technology equipment - Part 1: Safety requirements
-* EN 62479  Assessment of the compliance of low power electronic and electrical equipment with the basic restrictions related to human exposure to electromagnetic fields (10 MHz to 300 GHz)
+* EN 62479 Assessment of the compliance of low power electronic and electrical equipment with the basic restrictions related to human exposure to electromagnetic fields (10 MHz to 300 GHz)
 
 ![CE label](images/ce_label.png)
 
@@ -49,6 +49,23 @@ product is marked with a crossed-out wheeled dustbin.
 
 Units can be collected free of charge by WithSecure for disposal, contact
 [support](https://github.com/usbarmory/usbarmory/wiki#support) to arrange it.
+
+## UK Declaration of conformity
+
+The USB armory Mk II is in conformity with the relevant UK legislation:
+
+* Radio Equipment Regulations 2017
+
+References to the relevant harmonised standards used or references to the other
+technical specifications in relation to which conformity is declared:
+
+* BS EN 300 328 Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access to radio spectrum
+* BS EN 301 489-1 Electromagnetic compatibility and Radio spectrum Matters (ERM); ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 1: Common technical requirements
+* BS EN 301 489-17 Electromagnetic compatibility and Radio spectrum Matters (ERM); ElectroMagnetic Compatibility (EMC) standard for radio equipment; Part 17: Specific conditions for Broadband DataTransmission Systems
+* BS EN 62368-1 Audio/video, information and communication technology equipment - Part 1: Safety requirements
+* BS EN 62479 Assessment of the compliance of low power electronic and electrical equipment with the basic restrictions related to human exposure to electromagnetic fields (10 MHz to 300 GHz)
+
+![UKCA label](images/ukca_label.png)
 
 ## REACH and RoHS compliance declaration
 
