@@ -41,7 +41,7 @@ Debian examples:
 # unload the default LED modules
 modprobe -r leds_gpio led_class ledtrig_heartbeat
 
-echo 123 > /sys/class/gpio/export             # 96 (GPIO4[27]) + 27 == GPIO4[27]
+echo 123 > /sys/class/gpio/export             # 96 (GPIO4[0]) + 27 == GPIO4[27]
 
 # full brightness
 echo out > /sys/class/gpio/gpio123/direction
