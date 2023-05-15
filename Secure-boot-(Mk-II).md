@@ -32,7 +32,7 @@ This vulnerability has a severe barrier for practical exploitation on secure
 booted units, due to the extremely limited data throughput of the attack.
 
 Nonetheless, for threat models where this attack is a concern, it is
-recommended to mitigate it by blowing the `SDP_DISABLE` fuse. Alternatively, on the i.MX6UL, the [BEE](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#bus-encryption-engine-bee---imx6ul) can be activated to enable on-the-fly encryption of external memory, mitigating the the threat.
+recommended to mitigate it by blowing the `SDP_DISABLE` fuse. Alternatively, on the i.MX6UL, the [BEE](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#bus-encryption-engine-bee---imx6ul) can be activated to enable on-the-fly encryption of external memory, mitigating the threat.
 
 ## Disclaimer
 
