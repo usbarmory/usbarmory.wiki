@@ -3,7 +3,7 @@
 * Mk II - i.MX6ULZ
   * [i.MX6ULZ Reference Manual](https://www.nxp.com/webapp/Download?colCode=IMX6ULZRM)
   * [i.MX6ULZ Datasheet](https://www.nxp.com/docs/en/data-sheet/IMX6ULZCEC.pdf)
-  * [John McMaster](https://twitter.com/johndmcmaster) [chip maps for P/N MCIMX6Z0DVM09AB](https://siliconpr0n.org/map/nxp/mcimx6z0dvm09ab/)
+  * [siliconpr0n](https://siliconpr0n.org/) [chip maps for P/N MCIMX6Z0DVM09AB](https://siliconpr0n.org/map/nxp/mcimx6z0dvm09ab/)
 
 * Mk II - i.MX6UL
   * [i.MX6UL Reference Manual](https://www.nxp.com/webapp/Download?colCode=IMX6ULRM)
@@ -18,6 +18,7 @@
   * [i.MX53xD Datasheet](http://cache.nxp.com/files/32bit/doc/data_sheet/IMX53CEC.pdf)
   * [i.MX53 System Development User's Guide](http://cache.nxp.com/files/32bit/doc/user_guide/MX53UG.pdf)
   * [i.MX53 Secure Boot Application Note](http://cache.nxp.com/files/32bit/doc/app_note/AN4581.pdf)
+  * [siliconpr0n](https://siliconpr0n.org/) [chip maps for P/N MCIMX535DVV1C](https://siliconpr0n.org/archive/doku.php?id=infosecdj:freescale:mcimx51c)
 
 * Secure Boot
   * [habtool](https://github.com/usbarmory/crucible/tree/master/cmd/habtool)
