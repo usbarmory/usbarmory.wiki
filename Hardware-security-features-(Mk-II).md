@@ -81,6 +81,9 @@ A Linux kernel driver for the CAAM (i.MX6UL), which takes advantage of the
 OTPMK released by the SNVS, is available at
 [https://github.com/usbarmory/caam-keyblob](https://github.com/usbarmory/caam-keyblob).
 
+The TamaGo driver also supports the OTPMK for
+[key derivation](https://github.com/usbarmory/tamago/blob/master/soc/nxp/caam/key.go).
+
 ## Bus Encryption Engine (BEE) - i.MX6UL
 
 The BEE is included only on boards mounting the i.MX6UL SoC, it supports
