@@ -53,16 +53,16 @@ options:bn(64,32) rc4(char) des(long) aes(partial) blowfish(ptr)
 compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -fdebug-prefix-map=/build/openssl-3a17yR/openssl-1.1.1n=. -fstack-protector-strong -Wformat -Werror=format-security -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DAES_ASM -DBSAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DPOLY1305_ASM -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2
 ```
 
-| Device        | Algorithm   | Library | Engine | 256 bytes | 1024 bytes | 8192 bytes | 65536 bytes | 1048576 bytes |
-|:--------------|:------------|:--------|:-------|----------:|-----------:|-----------:|------------:|--------------:|
-| `UA-MKII-UL`  | aes-128-cbc | TamaGo  |   none |     2908k |      3660k |      3939k |       3973k |         3851k |
-| `UA-MKII-UL`  | aes-128-cbc | TamaGo  |   CAAM |     1947k |      6221k |     21528k |      30049k |        33880k |
-| `UA-MKII-ULZ` | aes-128-cbc | TamaGo  |   none |     4882k |      6177k |      6717k |       6769k |         6470k |
-| `UA-MKII-ULZ` | aes-128-cbc | TamaGo  |    DCP |     4556k |     13049k |     30422k |      35181k |        35509k |
-| `UA-MKII-ULZ` | aes-128-cbc | OpenSSL |   none |    22392k |     23097k |     23306k |      23166k |        21179k |
-| `UA-MKII-ULZ` | aes-128-cbc | OpenSSL |    DCP |     3895k |     11325k |     27399k |      29578k |          349k |
-| `UA-MKII-UL`  | sha256      | TamaGo  |   none |     2936k |      4599k |      5715k |       5860k |         5711k |
-| `UA-MKII-UL`  | sha256      | TamaGo  |   CAAM |     2006k |      7701k |     37418k |      70057k |        79801k |
-| `UA-MKII-ULZ` | sha256      | TamaGo  |   none |     4632k |      7759k |      9707k |       9973k |         9591k |
-| `UA-MKII-ULZ` | sha256      | TamaGo  |    DCP |     3979k |     13861k |     51863k |      73859k |        79532k |
-| `UA-MKII-ULZ` | sha256      | OpenSSL |   none |    18724k |     27143k |     31159k |      31522k |        26913k |
+| Device        | Algorithm   | Library | Accel | 256 bytes | 1024 bytes | 8192 bytes | 65536 bytes | 1048576 bytes |
+|:--------------|:------------|:--------|:------|----------:|-----------:|-----------:|------------:|--------------:|
+| `UA-MKII-UL`  | aes-128-cbc | TamaGo  |  none |     2908k |      3660k |      3939k |       3973k |         3851k |
+| `UA-MKII-UL`  | aes-128-cbc | TamaGo  |  CAAM |     1947k |      6221k |     21528k |      30049k |        33880k |
+| `UA-MKII-ULZ` | aes-128-cbc | TamaGo  |  none |     4882k |      6177k |      6717k |       6769k |         6470k |
+| `UA-MKII-ULZ` | aes-128-cbc | TamaGo  |   DCP |     4556k |     13049k |     30422k |      35181k |        35509k |
+| `UA-MKII-ULZ` | aes-128-cbc | OpenSSL |  none |    22392k |     23097k |     23306k |      23166k |        21179k |
+| `UA-MKII-ULZ` | aes-128-cbc | OpenSSL |   DCP |     3895k |     11325k |     27399k |      29578k |          349k |
+| `UA-MKII-UL`  | sha256      | TamaGo  |  none |     2936k |      4599k |      5715k |       5860k |         5711k |
+| `UA-MKII-UL`  | sha256      | TamaGo  |  CAAM |     2006k |      7701k |     37418k |      70057k |        79801k |
+| `UA-MKII-ULZ` | sha256      | TamaGo  |  none |     4632k |      7759k |      9707k |       9973k |         9591k |
+| `UA-MKII-ULZ` | sha256      | TamaGo  |   DCP |     3979k |     13861k |     51863k |      73859k |        79532k |
+| `UA-MKII-ULZ` | sha256      | OpenSSL |  none |    18724k |     27143k |     31159k |      31522k |        26913k |
