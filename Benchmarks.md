@@ -36,14 +36,15 @@ The [nbench](https://github.com/santoshsk007/nbench) utility is compiled with th
 
 | Device         | Memory Index  | Integer Index | Floating-Point Index |
 |:---------------|--------------:|--------------:|---------------------:|
-| Mk I -   1 GHz |         6.865 |         6.696 |                2.074 |
-| Mk I - 800 MHz |         5.489 |         5.374 |                1.664 |
+| UA-MKI   1 GHz |         6.865 |         6.696 |                2.074 |
+| UA-MKI 800 MHz |         5.489 |         5.374 |                1.664 |
 
 It should be noted that the USB armory ARM Cortex-A8 CPU includes the VFPLite floating point unit which is not as fast as other ARM FPUs.
 
 ## OpenSSL
 
 The standard openssl speed test (`-evp <algorithm> -elapsed`) for the USB armory performed with the following OpenSSL version:
+
 ```
 OpenSSL 1.1.1c  28 May 2019
 platform: linux-armv4
@@ -52,15 +53,7 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -march=armv7-a -mfloat-abi=hard -
 
 | Device         | Algorithm   | 16 bytes  | 64 bytes  | 256 bytes | 1024 bytes | 8192 bytes |
 |:---------------|:------------|----------:|----------:|----------:|-----------:|-----------:|
-| Mk I -   1 GHz | aes-128-cbc | 29687.22k | 39413.65k | 43330.99k |  44437.50k |  44763.82k |
-| Mk I -   1 GHz | aes-256-cbc | 23856.62k | 29832.90k | 32042.33k |  32642.73k |  32814.42k |
-| Mk I -   1 GHz | md5         |  8104.33k | 27627.54k | 76176.04k | 135892.65k | 176289.11k |
-| Mk I -   1 GHz | sha1        |  7774.18k | 25597.29k | 68051.54k | 115800.06k | 145615.53k |
-| Mk I -   1 GHz | sha256      |  6440.22k | 19502.38k | 44834.65k |  67462.83k |  79055.53k |
-| Mk I -   1 GHz | sha512      |  3439.53k | 13391.85k | 24435.63k |  36465.32k |  42737.66k |
-| Mk I - 800 MHz | aes-128-cbc | 23138.08k | 30913.64k | 34063.79k |  34768.21k |  34856.96k |
-| Mk I - 800 MHz | aes-256-cbc | 18633.98k | 23418.56k | 25074.69k |  25591.81k |  25665.54k |
-| Mk I - 800 MHz | md5         |  6900.10k | 23245.16k | 62323.29k | 108426.58k | 138171.73k |
-| Mk I - 800 MHz | sha1        |  6582.23k | 21377.34k | 55330.73k |  92574.38k | 114890.07k |
-| Mk I - 800 MHz | sha256      |  5297.29k | 15914.39k | 35794.94k |  53226.50k |  61794.99k |
-| Mk I - 800 MHz | sha512      |  2528.83k | 10322.69k | 18838.95k |  28400.64k |  33314.13k |
+| UA-MKI 800 MHz | aes-128-cbc |    23138k |    30913k |    34063k |     34768k |     34856k |
+| UA-MKI   1 GHz | aes-128-cbc |    29687k |    39413k |    43330k |     44437k |     44763k |
+| UA-MKI 800 MHz | sha256      |     5297k |    15914k |    35794k |     53226k |     61794k |
+| UA-MKI   1 GHz | sha256      |     6440k |    19502k |    44834k |     67462k |     79055k |
