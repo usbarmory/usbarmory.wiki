@@ -33,26 +33,36 @@ The [nbench](https://github.com/santoshsk007/nbench) utility is compiled with th
 | Mk II - 900 MHz  |         4.665 |         6.383 |                5.987 |
 | Mk II - 528 MHz  |         2.660 |         3.755 |                3.578 |
 
-## OpenSSL
+## Cryptographic functions
 
-The standard openssl speed test (`-evp <algorithm> -elapsed`) for the USB armory performed with the following OpenSSL version:
+The following tests compare CPU bound execution of cryptographic algorithms
+with their hardware accelerated counterparts.
+
+The [TamaGo](https://github.com/usbarmory/tamago/wiki) tests are executed using
+[tamago-example](https://github.com/usbarmory/tamago-example) `aes` and `sha`
+commands (without and with `soft`).
+
+The OpenSSL tests are executed using the standards `openssl speed -evp
+<algorithm> -elapsed` command, without and with `-engine afalg`, using the
+following version:
+
 ```
-OpenSSL 1.1.1c  28 May 2019
-platform: linux-armv4
-compiler: gcc -fPIC -pthread -Wa,--noexecstack -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -O2 -pipe -fstack-protector-strong -fno-plt -Wa,--noexecstack -D_FORTIFY_SOURCE=2 -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -O2 -pipe -fstack-protector-strong -fno-plt -Wl,-O1,--sort-common,--as-needed,-z,relro,-z,now -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DAES_ASM -DBSAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DPOLY1305_ASM -DNDEBUG -D_FORTIFY_SOURCE=2
+OpenSSL 1.1.1n  15 Mar 2022
+built on: Mon Feb 20 10:04:50 2023 UTC
+options:bn(64,32) rc4(char) des(long) aes(partial) blowfish(ptr)
+compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -fdebug-prefix-map=/build/openssl-3a17yR/openssl-1.1.1n=. -fstack-protector-strong -Wformat -Werror=format-security -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DAES_ASM -DBSAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DPOLY1305_ASM -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2
 ```
 
-| Device          | Algorithm   | 16 bytes  | 64 bytes  | 256 bytes | 1024 bytes | 8192 bytes |
-|:----------------|:------------|----------:|----------:|----------:|-----------:|-----------:|
-| Mk II - 900 MHz | aes-128-cbc | 17018.06k | 21100.07k | 22626.22k |  23031.13k |  23109.63k |
-| Mk II - 900 MHz | aes-256-cbc | 13572.35k | 16064.06k | 16906.33k |  17120.26k |  17164.97k |
-| Mk II - 900 MHz | md5         |  5651.23k | 18548.25k | 49282.13k |  82440.87k | 102883.33k |
-| Mk II - 900 MHz | sha1        |  4611.13k | 14033.11k | 32441.09k |  48374.10k |  56279.04k |
-| Mk II - 900 MHz | sha256      |  3359.35k |  9276.48k | 19726.68k |  27468.12k |  31001.26k |
-| Mk II - 900 MHz | sha512      |  2238.45k |  8984.17k | 15719.85k |  23549.61k |  27473.24k |
-| Mk II - 528 MHz | aes-128-cbc |  9999.55k | 12403.37k | 13272.66k |  13509.29k |  13579.61k |
-| Mk II - 528 MHz | aes-256-cbc |  7984.23k |  9445.63k |  9920.34k |  10048.17k |  10084.35k |
-| Mk II - 528 MHz | md5         |  3384.74k | 11023.49k | 29140.48k |  48677.21k |  60547.07k |
-| Mk II - 528 MHz | sha1        |  2791.46k |  8385.94k | 19295.15k |  28568.23k |  33226.75k |
-| Mk II - 528 MHz | sha256      |  2149.78k |  5787.99k | 11973.80k |  16328.70k |  18262.70k |
-| Mk II - 528 MHz | sha512      |  1332.70k |  5363.24k |  9300.82k |  13867.35k |  16198.31k |
+| Device              | Algorithm   | Library | Acceleration | 256 bytes | 1024 bytes | 8192 bytes | 65536 bytes | 1048576 bytes |
+|:--------------------|:------------|:--------|:-------------|----------:|-----------:|-----------:|------------:|--------------:|
+| UA-MKII-UL  528 MHz | aes-128-cbc | TamaGo  |         none |     2908k |      3660k |      3939k |       3973k |         3851k |
+| UA-MKII-UL  528 MHz | aes-128-cbc | TamaGo  |         CAAM |     1947k |      6221k |     21528k |      30049k |        33880k |
+| UA-MKII-ULZ 900 MHz | aes-128-cbc | TamaGo  |         none |     4882k |      6177k |      6717k |       6769k |         6470k |
+| UA-MKII-ULZ 900 MHz | aes-128-cbc | TamaGo  |          DCP |     4556k |     13049k |     30422k |      35181k |        35509k |
+| UA-MKII-ULZ 900 MHz | aes-128-cbc | OpenSSL |         none |    22392k |     23097k |     23306k |      23166k |        21179k |
+| UA-MKII-ULZ 900 MHz | aes-128-cbc | OpenSSL |          DCP |     3895k |     11325k |     27399k |      29578k |          349k |
+| UA-MKII-UL  528 MHz | sha256      | TamaGo  |         none |     2936k |      4599k |      5715k |       5860k |         5711k |
+| UA-MKII-UL  528 MHz | sha256      | TamaGo  |         CAAM |     2006k |      7701k |     37418k |      70057k |        79801k |
+| UA-MKII-ULZ 900 MHz | sha256      | TamaGo  |         none |     4632k |      7759k |      9707k |       9973k |         9591k |
+| UA-MKII-ULZ 900 MHz | sha256      | TamaGo  |          DCP |     3979k |     13861k |     51863k |      73859k |        79532k |
+| UA-MKII-ULZ 900 MHz | sha256      | OpenSSL |         none |    18724k |     27143k |     31159k |      31522k |        26913k |
