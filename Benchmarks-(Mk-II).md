@@ -57,12 +57,15 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 |:--------------|:------------|:--------|:------|----------:|-----------:|-----------:|------------:|--------------:|
 | `UA-MKII-UL`  | aes-128-cbc | TamaGo  |  none |     2908k |      3660k |      3939k |       3973k |         3851k |
 | `UA-MKII-UL`  | aes-128-cbc | TamaGo  |  CAAM |     1947k |      6221k |     21528k |      30049k |        33880k |
+| `UA-MKII-UL`  | aes-128-cbc | OpenSSL |  none |    13091k |     13529k |     13669k |      13544k |        12804k |
+| `UA-MKII-UL`  | aes-128-cbc | OpenSSL |  CAAM |     2435k |      7784k |     22926k |      13631k |          349k |
+| `UA-MKII-UL`  | sha256      | TamaGo  |  none |     2936k |      4599k |      5715k |       5860k |         5711k |
+| `UA-MKII-UL`  | sha256      | TamaGo  |  CAAM |     2006k |      7701k |     37418k |      70057k |        79801k |
+| `UA-MKII-UL`  | sha256      | OpenSSL |  none |    11060k |     15917k |     18238k |      18332k |        16448k |
 | `UA-MKII-ULZ` | aes-128-cbc | TamaGo  |  none |     4882k |      6177k |      6717k |       6769k |         6470k |
 | `UA-MKII-ULZ` | aes-128-cbc | TamaGo  |   DCP |     4556k |     13049k |     30422k |      35181k |        35509k |
 | `UA-MKII-ULZ` | aes-128-cbc | OpenSSL |  none |    22392k |     23097k |     23306k |      23166k |        21179k |
 | `UA-MKII-ULZ` | aes-128-cbc | OpenSSL |   DCP |     3895k |     11325k |     27399k |      29578k |          349k |
-| `UA-MKII-UL`  | sha256      | TamaGo  |  none |     2936k |      4599k |      5715k |       5860k |         5711k |
-| `UA-MKII-UL`  | sha256      | TamaGo  |  CAAM |     2006k |      7701k |     37418k |      70057k |        79801k |
 | `UA-MKII-ULZ` | sha256      | TamaGo  |  none |     4632k |      7759k |      9707k |       9973k |         9591k |
 | `UA-MKII-ULZ` | sha256      | TamaGo  |   DCP |     3979k |     13861k |     51863k |      73859k |        79532k |
 | `UA-MKII-ULZ` | sha256      | OpenSSL |  none |    18724k |     27143k |     31159k |      31522k |        26913k |
