@@ -41,19 +41,24 @@ The [nbench](https://github.com/santoshsk007/nbench) utility is compiled with th
 
 It should be noted that the USB armory ARM Cortex-A8 CPU includes the VFPLite floating point unit which is not as fast as other ARM FPUs.
 
-## OpenSSL
+## Cryptographic functions
 
-The standard openssl speed test (`-evp <algorithm> -elapsed`) for the USB armory performed with the following OpenSSL version:
+The following tests compare CPU bound execution of cryptographic algorithms
+with their hardware accelerated counterparts.
+
+The OpenSSL tests are executed using the standards `openssl speed -evp
+<algorithm> -elapsed` command, without and with `-engine afalg`, using the
+following version:
 
 ```
-OpenSSL 1.1.1c  28 May 2019
-platform: linux-armv4
-compiler: gcc -fPIC -pthread -Wa,--noexecstack -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -O2 -pipe -fstack-protector-strong -fno-plt -Wa,--noexecstack -D_FORTIFY_SOURCE=2 -march=armv7-a -mfloat-abi=hard -mfpu=vfpv3-d16 -O2 -pipe -fstack-protector-strong -fno-plt -Wl,-O1,--sort-common,--as-needed,-z,relro,-z,now -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DAES_ASM -DBSAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DPOLY1305_ASM -DNDEBUG -D_FORTIFY_SOURCE=2
+OpenSSL 1.1.1n  15 Mar 2022
+built on: Mon Feb 20 10:04:50 2023 UTC
+options:bn(64,32) rc4(char) des(long) aes(partial) blowfish(ptr)
+compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -fdebug-prefix-map=/build/openssl-3a17yR/openssl-1.1.1n=. -fstack-protector-strong -Wformat -Werror=format-security -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DAES_ASM -DBSAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DPOLY1305_ASM -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=2
 ```
 
-| Device         | Algorithm   | 16 bytes  | 64 bytes  | 256 bytes | 1024 bytes | 8192 bytes |
-|:---------------|:------------|----------:|----------:|----------:|-----------:|-----------:|
-| UA-MKI 800 MHz | aes-128-cbc |    23138k |    30913k |    34063k |     34768k |     34856k |
-| UA-MKI   1 GHz | aes-128-cbc |    29687k |    39413k |    43330k |     44437k |     44763k |
-| UA-MKI 800 MHz | sha256      |     5297k |    15914k |    35794k |     53226k |     61794k |
-| UA-MKI   1 GHz | sha256      |     6440k |    19502k |    44834k |     67462k |     79055k |
+| Device   | Algorithm   | Library | Accel  | 256 bytes | 1024 bytes | 8192 bytes | 65536 bytes | 1048576 bytes |
+|:---------|:------------|:--------|:-------|----------:|-----------:|-----------:|------------:|--------------:|
+| `UA-MKI` | aes-128-cbc | OpenSSL |   none |    35344k |     36419k |     36866k |      36459k |        31491k |
+| `UA-MKI` | aes-128-cbc | OpenSSL | SAHARA |     5323k |     12521k |     21463k |      22391k |          349k |
+| `UA-MKI` | sha256      | OpenSSL |   none |    31708k |     48182k |     56737k |      57212k |        47884k |
