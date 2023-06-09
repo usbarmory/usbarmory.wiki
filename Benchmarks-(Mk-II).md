@@ -71,10 +71,10 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 
 | Device        | Algorithm   | Library² | Accel |    32 bytes |
 |:--------------|:------------|:---------|:------|------------:|
-| `UA-MKII-UL`  | ecdsap256   | Tamago   |  none |        88/s |
-| `UA-MKII-UL`  | ecdsap256   | Tamago   |  CAAM |       217/s |
+| `UA-MKII-UL`  | ecdsap256   | TamaGo   |  none |        88/s |
+| `UA-MKII-UL`  | ecdsap256   | TamaGo   |  CAAM |       217/s |
 | `UA-MKII-UL`  | ecdsap256   | OpenSSL  |  none |       560/s |
-| `UA-MKII-ULZ` | ecdsap256   | Tamago   |  none |       147/s |
+| `UA-MKII-ULZ` | ecdsap256   | TamaGo   |  none |       147/s |
 | `UA-MKII-ULZ` | ecdsap256   | OpenSSL  |  none |       860/s |
 
 ² TamaGo: `(ecdsa) 10 (soft)?`, OpenSSL: `openssl speed ecdsap256`
