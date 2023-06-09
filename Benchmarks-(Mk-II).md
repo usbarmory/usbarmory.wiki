@@ -67,7 +67,7 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 | `UA-MKII-ULZ` | sha256      | TamaGo   |   DCP |     5220k |     17513k |     56999k |      76982k |        79532k |
 | `UA-MKII-ULZ` | sha256      | OpenSSL  |  none |    18724k |     27143k |     31159k |      31522k |        26913k |
 
-¹ TamaGo:  tamago-example `(aes|sha) 3 (soft)?`, OpenSSL: `openssl speed -evp (aes-128-cbc|sha256) -elapsed (-engine afalg)?`
+¹ TamaGo: `(aes|sha) 3 (soft)?`, OpenSSL: `openssl speed -evp (aes-128-cbc|sha256) -elapsed (-engine afalg)?`
 
 | Device        | Algorithm   | Library² | Accel |    32 bytes |
 |:--------------|:------------|:---------|:------|------------:|
@@ -77,4 +77,4 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 | `UA-MKII-ULZ` | ecdsap256   | Tamago   |  none |       147/s |
 | `UA-MKII-ULZ` | ecdsap256   | OpenSSL  |  none |       860/s |
 
-² TamaGo:  tamago-example `(ecdsa) 10 (soft)?`, OpenSSL: `openssl speed ecdsap256`
+² TamaGo: `(ecdsa) 10 (soft)?`, OpenSSL: `openssl speed ecdsap256`
