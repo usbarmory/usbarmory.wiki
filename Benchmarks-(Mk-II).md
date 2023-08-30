@@ -78,6 +78,6 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 | `UA-MKII-ULZ` | ecdsap256   | TamaGo   |  none  |       147/s |
 | `UA-MKII-ULZ` | ecdsap256   | OpenSSL  |  none  |       860/s |
 
-² TamaGo: `(ecdsa) 10 (soft)?`, OpenSSL: `openssl speed ecdsap256`
-ᵃ Timing Equalization protection enabled
+² TamaGo: `(ecdsa) 10 (soft)?`, OpenSSL: `openssl speed ecdsap256`  
+ᵃ Timing Equalization protection enabled  
 ᵇ Timing Equalization protection disabled
