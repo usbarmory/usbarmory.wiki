@@ -33,7 +33,7 @@ The [nbench](https://github.com/santoshsk007/nbench) utility is compiled with th
 | `UA-MKII-ULZ` |         4.665 |         6.383 |                5.987 |
 | `UA-MKII-UL`  |         2.660 |         3.755 |                3.578 |
 
-## Cryptographic functions
+## Cryptographic acceleration
 
 The following tests compare CPU bound execution of cryptographic algorithms
 with their hardware accelerated counterparts.
@@ -81,3 +81,9 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 ² TamaGo: `(ecdsa) 10 (soft)?`, OpenSSL: `openssl speed ecdsap256`  
 ᵃ Timing Equalization protection enabled  
 ᵇ Timing Equalization protection disabled
+
+## OTF DRAM encryption
+
+The Bus Encryption Engine ([BEE](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#bus-encryption-engine-bee---imx6ul)) supports on-the-fly (OTF) AES-128 (ECB or CTR) encryption/decryption on the AXI bus. The [GoTEE](https://github.com/usbarmory/GoTEE) [example application](https://github.com/usbarmory/GoTEE-example) supports BEE protection of the Trusted Applet RAM on i.MX6UL variants.
+
+The estimated performance penalty under a TamaGo unikernel is a basic memory allocation test running ~60% slower compared to cleartext RAM.
