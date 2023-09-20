@@ -84,6 +84,8 @@ compiler: gcc -fPIC -pthread -Wa,--noexecstack -Wall -Wa,--noexecstack -g -O2 -f
 
 ## OTF DRAM encryption
 
-The Bus Encryption Engine ([BEE](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#bus-encryption-engine-bee---imx6ul)) supports on-the-fly (OTF) AES-128 (ECB or CTR) encryption/decryption on the AXI bus. The [GoTEE](https://github.com/usbarmory/GoTEE) [example application](https://github.com/usbarmory/GoTEE-example) supports BEE protection of the Trusted Applet RAM on i.MX6UL variants.
+The Bus Encryption Engine ([BEE](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#bus-encryption-engine-bee---imx6ul)) supports on-the-fly (OTF) AES-128 (ECB or CTR) encryption/decryption on the AXI bus.
 
-The estimated performance penalty under a TamaGo unikernel is a basic memory allocation test running ~60% slower compared to cleartext RAM.
+The [GoTEE](https://github.com/usbarmory/GoTEE) [example application](https://github.com/usbarmory/GoTEE-example) supports BEE protection of the Trusted Applet RAM on i.MX6UL variants.
+
+Enabling BEE imposes a performance penalty: a basic memory allocation test on OTF encrypted regions can be up to ~60% slower compared to running the same test with BEE disabled.
