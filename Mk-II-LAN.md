@@ -19,8 +19,8 @@ usbarmory@withsecure.com.
 
 ## System-on-Chip
 
-The USB armory Mk II LAN default System-on-Chip (SoC) is the NXP i.MX6ULZ, P/N
-MCIMX6Z0DVM09AB (900 MHz).
+The USB armory Mk II LAN default System-on-Chip (SoC) is the NXP i.MX6ULL, P/N
+MCIMX6Y2DVM09AB (900 MHz).
 
 An SoC variant using the pin-to-pin compatible i.MX6UL, P/N MCIMX6G3DVM05AB (528
 MHz) is available, for custom orders, to provide additional security features such as OTF DRAM
