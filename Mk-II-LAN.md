@@ -1,0 +1,83 @@
+The USB armory from [WithSecure Foundry](https://foundry.withsecure.com) is an open
+source hardware design, implementing a flash drive sized computer.
+
+![Mk II LAN](images/armory-mark-two-poe.png)
+
+## Purchasing
+
+See [Ordering information](https://github.com/usbarmory/usbarmory/wiki/Ordering-information)
+for USB armory Mk II variants, accessories and purchase options.
+
+The USB armory Mk II can be purchased at the following resellers:
+  * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
+  * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
+  * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
+  * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
+
+Custom/bulk order inquiries can be placed directly by contacting
+usbarmory@withsecure.com.
+
+## System-on-Chip
+
+The USB armory Mk II LAN default System-on-Chip (SoC) is the NXP i.MX6ULZ, P/N
+MCIMX6Z0DVM09AB (900 MHz).
+
+An SoC variant using the pin-to-pin compatible i.MX6UL, P/N MCIMX6G3DVM05AB (528
+MHz) is available, for custom orders, to provide additional security features such as OTF DRAM
+encryption ([features comparison](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II))),
+with the trade-off of a slower clock rate.
+
+## Security features
+
+See a detailed description [here](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)).
+
+## Communication interfaces
+
+### USB
+
+The USB armory Mk II LAN model features a physical 10/100 Mbit/s Ethernet port,
+the LAN port supports Power over Ethernet (PoE), compliant to IEEE 802.3af, to
+power up the board.
+
+The USB armory Mk II LAN also features a Type-C USB receptacle capable of dual
+role (DRP).
+
+## Storage media
+
+The USB armory Mk II LAN includes a 16 GB eMMC flash memory on the board. A
+slide switch allows selection of the boot mode (USB vs eMMC).
+
+## Software
+
+* A wide variety of Linux distributions is [available](https://github.com/usbarmory/usbarmory/wiki/Available-images), the main one supported by WithSecure is a [Debian image](https://github.com/usbarmory/usbarmory-debian-base_image).
+
+* The [TamaGo](https://github.com/usbarmory/tamago) bare metal Go compiler
+includes [imx6 drivers](https://github.com/usbarmory/tamago/tree/master/soc/nxp/imx6ul)
+and [Mk II board support](https://github.com/usbarmory/tamago/tree/master/board/usbarmory).
+
+* A Linux kernel driver for the DCP (i.MX6ULZ), which takes advantage of the
+OTPMK released by the SNVS, is available at
+[https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp).
+
+* A Linux kernel driver for the CAAM (i.MX6UL), which takes advantage of the
+OTPMK released by the SNVS, is available at
+[https://github.com/usbarmory/caam-keyblob](https://github.com/usbarmory/caam-keyblob).
+
+* The [INTERLOCK](https://github.com/usbarmory/interlock) file encryption
+front-end supports both CAAM and DCP through such drivers.
+
+* The [crucible](https://github.com/usbarmory/crucible/tree/master/cmd/crucible)
+utility provides user space support for reading, and writing, One-Time-Programmable (OTP) fuses.
+
+* The [habtool](https://github.com/usbarmory/crucible/tree/master/cmd/habtool)
+utility provides support for Secure Boot provisioning and executable signing.
+
+* The [armoryctl](https://github.com/usbarmory/armoryctl) tool provides user
+space support for communicating with the Mk II internal peripherals.
+
+* The [TamaGo](https://github.com/usbarmory/tamago) framework has been used to create
+the following USB armory Mk II applications:
+  * [GoKey](https://github.com/usbarmory/GoKey) - OpenPGP/U2F smartcard.
+  * [GoTEE](https://github.com/usbarmory/GoTEE) - Trusted Execution Environment w/ TrustZone.
+  * [armory-drive](https://github.com/usbarmory/armory-drive) - USB encrypted drive.
+  * [armory-boot](https://github.com/usbarmory/armory-boot) - secure primary boot loader.
