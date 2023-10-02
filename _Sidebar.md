@@ -11,7 +11,8 @@
 
 * USB armory Mk II
   * [Datasheet](https://github.com/usbarmory/usbarmory/wiki/media/usbarmory-mark-two-datasheet-rev3.0.pdf)
-  * [Introduction](https://github.com/usbarmory/usbarmory/wiki/Mk-II-Introduction)
+  * [USB model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-Introduction)
+  * [LAN model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN)
   * Bill of materials: [γ](https://usbarmory.github.io/BOM/usbarmory-mark-two.html), [β](https://usbarmory.github.io/BOM/usbarmory-mark-two-beta.html)
   * [Security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II))
   * [Secure boot](https://github.com/usbarmory/usbarmory/wiki/Secure-boot-(Mk-II))

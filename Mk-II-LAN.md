@@ -57,7 +57,7 @@ slide switch allows selection of the boot mode (USB vs eMMC).
 includes [imx6 drivers](https://github.com/usbarmory/tamago/tree/master/soc/nxp/imx6ul)
 and [Mk II board support](https://github.com/usbarmory/tamago/tree/master/board/usbarmory).
 
-* A Linux kernel driver for the DCP (i.MX6ULZ), which takes advantage of the
+* A Linux kernel driver for the DCP (i.MX6ULL), which takes advantage of the
 OTPMK released by the SNVS, is available at
 [https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp).
 

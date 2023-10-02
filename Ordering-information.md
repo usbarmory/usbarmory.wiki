@@ -1,10 +1,10 @@
 Standard orders
 ---------------
 
-| P/N¹               | Revision¹ | Description                                                                                                                                                                                                  |
-|--------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| P/N¹               | Revision¹ | Description                                                                                                                                                                                    |
+|--------------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `UA-MKII-ULZ-512M` | γ, β      | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM • [enclosure](https://github.com/usbarmory/usbarmory/wiki/Enclosures-(Mk-II)) |
-| `UA-MKII-DA`       | 1         | [Debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory) for the USB armory Mk II                                                                      |
+| `UA-MKII-DA`       | 1         | [Debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory) for the USB armory Mk II                                                               |
 
 ¹ Manufacturer referencing shown. Resellers identifiers may differ, use description and revision information to match.  
 
@@ -27,15 +27,15 @@ Custom/bulk orders
 |------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------|
 | `UA-MKII-LAN-UL-1G`    | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 1   GB RAM • PoE LAN |
 | `UA-MKII-LAN-UL-512M`  | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 512 MB RAM • PoE LAN |
-| `UA-MKII-LAN-ULZ-1G`   | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 1   GB RAM • PoE LAN |
-| `UA-MKII-LAN-ULZ-512M` | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM • Poe LAN |
+| `UA-MKII-LAN-ULL-1G`   | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULL 900 MHz • 1   GB RAM • PoE LAN |
+| `UA-MKII-LAN-ULL-512M` | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULL 900 MHz • 512 MB RAM • Poe LAN |
 | `UA-MKII-UL-512M`      | γ            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 512 MB RAM           |
 | `UA-MKII-UL-1G`        | γ            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 1   GB RAM           |
 | `UA-MKII-ULZ-1G`       | γ            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 1   GB RAM           |
 | `UA-MKII-ENC`          | 2 (for γ, β) | [Enclosure](https://github.com/usbarmory/usbarmory/wiki/Enclosures-(Mk-II)) for `UA-MKII-UL*-*` • custom colors available  |
 | `UA-MKII-DRIVE`        | γ            | `UA-MKII-ULZ-512M` pre-installed with [Armory Drive](https://github.com/usbarmory/armory-drive) firmware                   |
 
-ᵞ [Security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)): [HAB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#high-assurance-boot-habv4), [CAAM](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#cryptographic-accelerator-and-assurance-module-caam---imx6ul) (UL), [RNGB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#random-number-generator-rngb---imx6ulz) (ULZ), [DCP](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#data-co-processor-dcp---imx6ulz) (ULZ), [SNVS](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#secure-non-volatile-storage-snvs), [TZ](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#arm-trustzone), [RPMB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#emmc-replay-protected-memory-blocks-rpmb), [ATECC608B](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements), [SE050](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements)  
+ᵞ [Security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)): [HAB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#high-assurance-boot-habv4), [CAAM](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#cryptographic-accelerator-and-assurance-module-caam---imx6ul) (UL), [RNGB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#random-number-generator-rngb---imx6ulz) (ULZ/ULL), [DCP](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#data-co-processor-dcp---imx6ulz) (ULZ/ULL), [SNVS](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#secure-non-volatile-storage-snvs), [TZ](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#arm-trustzone), [RPMB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#emmc-replay-protected-memory-blocks-rpmb), [ATECC608B](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements), [SE050](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements)  
 
 [WithSecure Foundry](https://foundry.withsecure.com) accepts
 standard and custom orders, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@withsecure.com.
@@ -45,8 +45,8 @@ End-of-life (EOL)
 
 The following items are discontinued and no longer manufactured.
 
-| P/N                | Revision | Description                                                                                                             |
-|--------------------|----------|-------------------------------------------------------------------------------------------------------------------------|
+| P/N                | Revision | Description                                                                                                      |
+|--------------------|----------|------------------------------------------------------------------------------------------------------------------|
 | `UA-MKII-ULZ-512M` | β        | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM |
 | `UA-MKI`           | Mk I     | [USB armory Mk I](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-i) • i.MX53 800 MHz • 512 MB RAM     |
 | `UA-MKI-HA`        | R1       | [Host adapter](https://github.com/usbarmory/usbarmory/wiki/Host-adapter) for the USB armory Mk I                 |

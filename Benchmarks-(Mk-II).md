@@ -13,12 +13,18 @@ All tests have been performed under Arch Linux ARM.
 The USB armory Mk II CPU is an ARM Cortex-A7, with an approximate efficiency
 rating of 1.9 DMIPS/MHz.
 
-The standard version mounts the i.MX6ULZ CPU (P/N MCIMX6Z0DVM09AB) which is
+The standard USB version mounts the i.MX6ULZ CPU (P/N MCIMX6Z0DVM09AB) which is
 clocked at 900 MHz.
 
-A [variant](https://github.com/usbarmory/usbarmory/wiki/Ordering-information)
-(custom/bulk orders only) with the i.MX6UL (P/N MCIMX6G3DVM05AB) is clocked at
-528 MHz.
+The standard LAN version mounts the i.MX6ULL CPU (P/N MCIMX6Y2DVM09AB) which is
+clocked identically to the i.MX6ULZ, all i.MX6ULL benchmarks apply identically
+to this model as well.
+
+Both models can be
+[ordered](https://github.com/usbarmory/usbarmory/wiki/Ordering-information)
+(custom/bulk orders only) with the i.MX6UL (P/N MCIMX6G3DVM05AB) which is
+clocked at 528 MHz and has
+[distinct security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)).
 
 ## nbench
 

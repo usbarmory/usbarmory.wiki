@@ -46,14 +46,15 @@ The following sections provide information specific to each USB armory model.
 <img src="images/armory-mark-two-lan-top.png" width="350"> <img src="images/armory-mark-two-lan-poe-1.png" width="350">
 
 * Specifications
-  * SoC: NXP i.MX6UL/i.MX6ULZ ARM® Cortex™-A7 528/900 MHz
   * RAM: 512 MB or 1 GB DDR3
   * Internal storage: 16 GB eMMC
   * Secure elements: NXP SE050, Microchip ATECC608A
-  * LAN model:
+  * [LAN model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN):
+    * SoC: NXP i.MX6UL/i.MX6ULL ARM® Cortex™-A7 528/900 MHz
     * Ethernet: 10/100-Mbps with IEEE 802.3af Power over Ethernet
     * USB 2.0 over USB-C: DRP plug
-  * USB model:
+  * [USB model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-Introduction):
+    * SoC: NXP i.MX6UL/i.MX6ULZ ARM® Cortex™-A7 528/900 MHz
     * External storage: microSD slot
     * Bluetooth module: u-blox ANNA-B112 BLE
     * USB 2.0 over USB-C: DRP receptacle + UFP plug
@@ -72,7 +73,7 @@ The following sections provide information specific to each USB armory model.
 * [Boot modes](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II))
 * [Bluetooth](https://github.com/usbarmory/usbarmory/wiki/Bluetooth)
 * [I²C](https://github.com/usbarmory/usbarmory/wiki/I²C-(Mk-II))
-* Cryptography co-processor drivers: [DCP](https://github.com/usbarmory/mxs-dcp) (i.MX6ULZ), [CAAM](https://github.com/usbarmory/caam-keyblob) (i.MX6UL)
+* Cryptography co-processor drivers: [DCP](https://github.com/usbarmory/mxs-dcp) (i.MX6ULZ/i.MX6ULL), [CAAM](https://github.com/usbarmory/caam-keyblob) (i.MX6UL)
 * Hardware control tool: [armoryctl](https://github.com/usbarmory/armoryctl)
 * [Errata](https://github.com/usbarmory/usbarmory/wiki/Errata-(Mk-II))
 

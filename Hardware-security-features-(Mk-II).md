@@ -4,9 +4,12 @@ The following table summarizes the available hardware security features,
 depending on the USB armory Mk II
 [model](https://github.com/usbarmory/usbarmory/wiki/Ordering-information).
 
-The standard retail version mounts a faster (900 MHz) i.MX6ULZ SoC, compared to
+The standard USB version mounts a faster (900 MHz) i.MX6ULZ SoC, compared to
 the i.MX6UL (528 MHz) variant, with the main trade-off of lack of OTF DRAM
 encryption.
+
+The standard LAN version mounts the i.MX6ULL SoC which is identical to the
+i.MX6ULZ in terms of performance and features.
 
 The i.MX6UL variant features additional security properties, allowing external RAM
 encryption and a more complete internal cryptographic accelerator, is available
@@ -38,8 +41,8 @@ more information and usage instructions.
 
 ## Random Number Generator (RNGB) - i.MX6ULZ
 
-On boards mounting the i.MX6ULZ SoC option the TRNG functionality is
-provided by the dedicated RNGB block.
+On boards mounting the i.MX6ULZ/i.MX6ULL SoC the TRNG functionality is provided
+by the dedicated RNGB block.
 
 The RNGB driver is included and operational in modern Linux kernels (within the `hw_random` framework) and in [TamaGo](https://github.com/usbarmory/tamago/tree/master/soc/nxp/rngb).
 
@@ -68,11 +71,11 @@ Detection and reporting."
 
 A device specific random 256-bit OTPMK key is fused in each SoC at
 manufacturing time, this key is unreadable and can only be used by the DCP
-(i.MX6ULZ) or CAAM (i.MX6UL) for AES encryption/decryption of user data, through
-the Secure Non-Volatile Storage (SNVS) companion block.
+(i.MX6ULZ/i.MX6ULL) or CAAM (i.MX6UL) for AES encryption/decryption of user
+data, through the Secure Non-Volatile Storage (SNVS) companion block.
 
-A Linux kernel driver for the DCP (i.MX6ULZ), which takes advantage of the
-OTPMK released by the SNVS, is available at
+A Linux kernel driver for the DCP (i.MX6ULZ/i.MX6ULL), which takes advantage of
+the OTPMK released by the SNVS, is available at
 [https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp).
 
 The TamaGo driver also supports the OTPMK for
