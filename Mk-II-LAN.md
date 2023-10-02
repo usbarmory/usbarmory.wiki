@@ -8,13 +8,7 @@ source hardware design, implementing a flash drive sized computer.
 See [Ordering information](https://github.com/usbarmory/usbarmory/wiki/Ordering-information)
 for USB armory Mk II variants, accessories and purchase options.
 
-The USB armory Mk II can be purchased at the following resellers:
-  * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
-  * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
-  * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
-  * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
-
-Custom/bulk order inquiries can be placed directly by contacting
+The LAN model is currently only available for custom/bulk orders which can be placed directly by contacting
 usbarmory@withsecure.com.
 
 ## System-on-Chip
