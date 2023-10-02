@@ -10,6 +10,8 @@ USB armory, mind that alternatively host communication can also be achieved
 in a similar manner when using [TamaGo](https://github.com/usbarmory/tamago)
 unikernels ([example](https://github.com/usbarmory/tamago-example)).
 
+FIXME
+
 # CDC Ethernet
 
 This mode allows to interact with the USB armory just like a standard TCP/IP

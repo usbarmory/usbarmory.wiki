@@ -31,6 +31,11 @@ fails to find valid instructions.
   1. Try microSD
   2. Fall back to USB SDP mode
 
+# USB armory Mk II LAN boot modes
+
+On the USB armory Mk II LAN model there is no external microSD slot, the right
+switch position and fall back mechanisms therefore both set USB SDP mode.
+
 # Serial Download Protocol (SDP)
 
 The `armory-boot-usb` serial downloader can be found in the

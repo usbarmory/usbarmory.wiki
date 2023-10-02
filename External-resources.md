@@ -3,7 +3,7 @@
 * Mk II - i.MX6ULZ
   * [i.MX6ULZ Reference Manual](https://www.nxp.com/webapp/Download?colCode=IMX6ULZRM)
   * [i.MX6ULZ Datasheet](https://www.nxp.com/docs/en/data-sheet/IMX6ULZCEC.pdf)
-  * [siliconpr0n](https://siliconpr0n.org/) chip maps for P/N [MCIMX6Z0DVM09AB](https://siliconpr0n.org/map/nxp/mcimx6z0dvm09ab/)
+  * [siliconpr0n](https://siliconpr0n.org/) chip maps for P/Ns [MCIMX6Z0DVM09AB](https://siliconpr0n.org/map/nxp/mcimx6z0dvm09ab/), [ATECC608A](https://siliconpr0n.org/map/atmel/atecc608a), [SE050](https://siliconpr0n.org/map/nxp/se050a1hq1/)
 
 * Mk II - i.MX6UL
   * [i.MX6UL Reference Manual](https://www.nxp.com/webapp/Download?colCode=IMX6ULRM)
