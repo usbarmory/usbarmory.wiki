@@ -43,13 +43,21 @@ The following sections provide information specific to each USB armory model.
 
 <img src="images/armory-mark-two-bottom.png" width="350"> <img src="images/armory-mark-two-top.png" width="350">
 
+<img src="images/armory-mark-two-lan-top.png" width="350"> <img src="images/armory-mark-two-lan-poe-1.png" width="350">
+
 * Specifications
   * SoC: NXP i.MX6UL/i.MX6ULZ ARM® Cortex™-A7 528/900 MHz
   * RAM: 512 MB or 1 GB DDR3
-  * Storage: internal 16 GB eMMC + external microSD
-  * Bluetooth module: u-blox ANNA-B112 BLE
-  * USB 2.0 over USB-C: DRP receptacle + UFP plug
-  * Secure elements: NXP SE050 (rev. γ), Microchip ATECC608A + NXP A71CH (rev. β)
+  * Internal storage: 16 GB eMMC
+  * Secure elements: NXP SE050, Microchip ATECC608A
+  * LAN model:
+    * Ethernet: 10/100-Mbps with IEEE 802.3af Power over Ethernet
+    * USB 2.0 over USB-C: DRP plug
+  * USB model:
+    * External storage: microSD slot
+    * Bluetooth module: u-blox ANNA-B112 BLE
+    * USB 2.0 over USB-C: DRP receptacle + UFP plug
+
 * [Datasheet](https://github.com/usbarmory/usbarmory/wiki/media/usbarmory-mark-two-datasheet-rev3.0.pdf)
 * [Introduction](https://github.com/usbarmory/usbarmory/wiki/Mk-II-Introduction)
 * Bill of materials: [rev. γ](https://usbarmory.github.io/BOM/usbarmory-mark-two.html), [rev. β](https://usbarmory.github.io/BOM/usbarmory-mark-two-beta.html)

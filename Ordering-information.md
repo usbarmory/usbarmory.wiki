@@ -25,10 +25,10 @@ Custom/bulk orders
 
 | P/N                    | Revision     | Description                                                                                                                |
 |------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------|
-| `UA-MKII-LAN-UL-1G`    | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 1   GB RAM • LAN/PoE |
-| `UA-MKII-LAN-UL-512M`  | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 512 MB RAM • LAN/PoE |
-| `UA-MKII-LAN-ULZ-1G`   | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 1   GB RAM • LAN/PoE |
-| `UA-MKII-LAN-ULZ-512M` | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM • LAN/PoE |
+| `UA-MKII-LAN-UL-1G`    | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 1   GB RAM • PoE LAN |
+| `UA-MKII-LAN-UL-512M`  | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 512 MB RAM • PoE LAN |
+| `UA-MKII-LAN-ULZ-1G`   | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 1   GB RAM • PoE LAN |
+| `UA-MKII-LAN-ULZ-512M` | β            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM • Poe LAN |
 | `UA-MKII-UL-512M`      | γ            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 512 MB RAM           |
 | `UA-MKII-UL-1G`        | γ            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6UL  528 MHz • 1   GB RAM           |
 | `UA-MKII-ULZ-1G`       | γ            | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 1   GB RAM           |

@@ -1,4 +1,8 @@
 
+The USB armory Mk II LAN supports USB 2.0 connectivity over its USB-C connector
+which acts as a dual role port (DRP), Ethernet connectivity is available over
+its LAN port.
+
 The USB armory Mk II supports USB 2.0 connectivity over USB-C connectors, one
 dual role port (DRP) receptacle and one Upstream Facing Port (UFP) plug.
 
@@ -6,17 +10,23 @@ The USB armory Mk I supports USB 2.0 connectivity over a single One-The-Go
 (OTG) Type-A plug.
 
 The following instructions assume that a Linux distribution is running on the
-USB armory, mind that alternatively host communication can also be achieved
-in a similar manner when using [TamaGo](https://github.com/usbarmory/tamago)
-unikernels ([example](https://github.com/usbarmory/tamago-example)).
+USB armory, mind that host communication can also be achieved in a similar
+manner when using [TamaGo](https://github.com/usbarmory/tamago) unikernels
+([example](https://github.com/usbarmory/tamago-example)).
 
-FIXME
+# PoE Ethernet
+
+The USB armory Mk II LAN model features a physical 10/100 Mbit/s Ethernet port
+natively supported on Linux by the `fec` (MAC) and `dp83822` (PHY) drivers.
+
+The LAN port supports Power over Ethernet (PoE), compliant to IEEE 802.3af, to
+power up the board.
 
 # CDC Ethernet
 
 This mode allows to interact with the USB armory just like a standard TCP/IP
-server, additionally this also allows the USB armory to contact the USB host
-and its services.
+server through one of its USB ports, additionally this also allows the USB
+armory to contact the USB host and its services.
 
 When configured for Ethernet operation the USB armory board automatically
 triggers the relevant host driver to enable TCP/IP communication.
