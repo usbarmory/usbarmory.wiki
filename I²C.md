@@ -23,7 +23,7 @@ The example device tree enables this I²C configuration on the pin header:
 Once the i2c-dev kernel module is loaded, it is possible to access the I²C
 device via character device /dev/i2c-0 using userland tools such as i2c-tools
 or, in case of an EEPROM device, a modified verision of
-[eeprog](http://darkswarm.org/eeprog-0.7.6-tear5.tar.gz).
+[eeprog](https://github.com/jsarenik/eeprog.git).
 
 The following example shows detection, read and write operations on the
 Microchip 24LC16B EEPROM.
