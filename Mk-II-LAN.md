@@ -33,11 +33,11 @@ The USB armory Mk II LAN model can be powered either from Power over Ethernet
 :warning: the [boot mode](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II))
 affects power supply and USB port roles.
 
-*PoE can only be used when the unit is set in eMMC boot mode*, in this
+**PoE can only be used when the unit is set in eMMC boot mode**, in this
 configuration the USB port acts as a downstream facing port (DFP in host mode)
-and therefore only isolated USB peripherals can be attached.
+and therefore **only isolated USB peripherals can be attached**.
 
-*USB power can be supplied in both modes, when doing so PoE must not be used.*
+USB power can be supplied in both modes, **when powering through USB PoE must not be used**.
 
 ## Communication interfaces
 
