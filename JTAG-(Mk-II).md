@@ -16,7 +16,7 @@ ARM debugging features
 ----------------------
 
 On ARM Cortex-A7 cores access to ARM debugging features is controlled
-via the [debug Authentication interface](https://developer.arm.com/documentation/ddi0464/d/Debug/External-debug-interface?lang=en).
+via the [debug authentication interface](https://developer.arm.com/documentation/ddi0464/d/Debug/External-debug-interface?lang=en).
 
 The following signals are expected by the ARM core to be routed in the SoC
 configuration:
