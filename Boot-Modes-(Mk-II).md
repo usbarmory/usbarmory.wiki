@@ -37,6 +37,9 @@ On the USB armory Mk II LAN model there is no external microSD slot, therefore
 the right switch position (which is labeled `USB` instead of `uSD`) and fall
 back mechanisms both set USB SDP mode.
 
+:warning: booting from eMMC supports *USB host mode only* and the unit is meant
+to be *powered only through PoE* in such boot mode.
+
 # Serial Download Protocol (SDP)
 
 The `armory-boot-usb` serial downloader can be found in the
