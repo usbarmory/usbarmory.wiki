@@ -47,7 +47,7 @@ The USB armory Mk II LAN model features a physical 10/100 Mbit/s Ethernet port,
 the LAN port supports Power over Ethernet (PoE), compliant to IEEE 802.3af, to
 power up the board.
 
-:warning: power can be provided also through USB but *only in [USB SDP mode](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II)#usb-armory-mk-ii-lan-boot-modes)*
+:warning: PoE can only be used in eMMC boot mode.
 
 ### USB
 
