@@ -25,6 +25,20 @@ with the trade-off of a slower clock rate.
 
 See a detailed description [here](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)).
 
+## Power supply
+
+The USB armory Mk II LAN model can be powered either from Power over Ethernet
+(PoE) or USB.
+
+:warning: the [boot mode](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II))
+affects power supply and USB port roles.
+
+*PoE can only be used when the unit is set in eMMC boot mode*, in this
+configuration the USB port acts as a downstream facing port (DFP in host mode)
+and therefore only isolated USB peripherals can be attached.
+
+*USB power can be supplied in both modes, when doing so PoE must not be used.*
+
 ## Communication interfaces
 
 ### PoE Ethernet
@@ -37,8 +51,10 @@ power up the board.
 
 ### USB
 
-The USB armory Mk II LAN features a single Type-C USB receptacle capable of dual
-role (DRP).
+The USB armory Mk II LAN features a single Type-C USB receptacle set to:
+
+* downstream facing port (DFP in host mode) in eMMC boot mode, power supply through PoE only
+* upstream facing port (UFP in device mode) in USB SDP mode, power supply through USB only
 
 ## Storage media
 
