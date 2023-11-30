@@ -56,6 +56,8 @@ The USB armory Mk II LAN features a single Type-C USB receptacle set to:
 * downstream facing port (DFP in host mode) in eMMC boot mode, power supply through PoE only
 * upstream facing port (UFP in device mode) in USB SDP mode, power supply through USB only
 
+:warning: only isolated USB peripherals can be attached in DFP / eMMC boot modes.
+
 ## Storage media
 
 The USB armory Mk II LAN includes a 16 GB eMMC flash memory on the board. A
