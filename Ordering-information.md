@@ -1,10 +1,10 @@
 Standard orders
 ---------------
 
-| P/N¹               | Revision¹ | Description                                                                                                                                                                                    |
-|--------------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `UA-MKII-ULZ-512M` | γ, β      | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM • [enclosure](https://github.com/usbarmory/usbarmory/wiki/Enclosures-(Mk-II)) |
-| `UA-MKII-DA`       | 1         | [Debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory) for the USB armory Mk II                                                               |
+| P/N¹               | Revision¹ | Description                                                                                                                                                                                                                                                                         |
+|--------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `UA-MKII-ULZ-512M` | γ, β      | [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-ii) • i.MX6ULZ 900 MHz • 512 MB RAM • 16 GB eMMC • [USB](https://github.com/usbarmory/usbarmory/wiki/Mk-II-Introduction) • [enclosure](https://github.com/usbarmory/usbarmory/wiki/Enclosures-(Mk-II)) |
+| `UA-MKII-DA`       | 1         | [Debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory) for the USB armory Mk II                                                                                                                                                    |
 
 ¹ Manufacturer referencing shown. Resellers identifiers may differ, use description and revision information to match.  
 
