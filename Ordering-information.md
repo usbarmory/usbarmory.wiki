@@ -16,7 +16,7 @@ Standard parts can be purchased at the following resellers:
 * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
 * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
 * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
-* [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
+* [HackmoD](https://www.hackmod.de/p/usb-armory-stick-mark-2)
 
 Additionally [WithSecure Foundry](https://foundry.withsecure.com) accepts
 standard and custom orders, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@withsecure.com.

@@ -14,7 +14,7 @@ The USB armory Mk II can be purchased at the following resellers:
   * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
   * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
   * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
-  * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
+  * [HackmoD](https://www.hackmod.de/p/usb-armory-stick-mark-2)
 
 Custom/bulk order inquiries can be placed directly by contacting
 usbarmory@withsecure.com.
