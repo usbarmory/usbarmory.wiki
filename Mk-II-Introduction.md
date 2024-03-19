@@ -98,11 +98,15 @@ and [Mk II board support](https://github.com/usbarmory/tamago/tree/master/board/
 
 * A Linux kernel driver for the DCP (i.MX6ULZ), which takes advantage of the
 OTPMK released by the SNVS, is available at
-[https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp).
+[https://github.com/usbarmory/mxs-dcp](https://github.com/usbarmory/mxs-dcp),
+the TamaGo driver also supports the OTPMK for
+[key derivation](https://github.com/usbarmory/tamago/blob/master/soc/nxp/dcp/key.go).
 
 * A Linux kernel driver for the CAAM (i.MX6UL), which takes advantage of the
 OTPMK released by the SNVS, is available at
-[https://github.com/usbarmory/caam-keyblob](https://github.com/usbarmory/caam-keyblob).
+[https://github.com/usbarmory/caam-keyblob](https://github.com/usbarmory/caam-keyblob),
+the TamaGo driver also supports the OTPMK for
+[key derivation](https://github.com/usbarmory/tamago/blob/master/soc/nxp/caam/key.go).
 
 * The [INTERLOCK](https://github.com/usbarmory/interlock) file encryption
 front-end supports both CAAM and DCP through such drivers.

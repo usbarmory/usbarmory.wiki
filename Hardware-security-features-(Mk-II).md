@@ -24,11 +24,11 @@ only for [custom/bulk orders](https://github.com/usbarmory/usbarmory/wiki/Orderi
 | SNVS  | Secure Non-Volatile Storage          | all                | retail       |
 | BEE   | On-the-fly external RAM encryption   | i.MX6UL  (528 MHz) | custom/bulk  |
 | TZ    | ARM® TrustZone®                      | all                | retail       |
-| SE050 | NXP SE050 secure element             | rev. γ             | retail       |
-| SE050 | NXP SE050 secure element             | rev. β (LAN)       | custom/bulk  |
+| SE050 | NXP SE050 secure element             | USB rev. γ         | retail       |
+| SE050 | NXP SE050 secure element             | LAN rev. β         | custom/bulk  |
 | ATECC | Microchip ATECC608B secure element   | all                | custom/bulk  |
-| ATECC | Microchip ATECC608A secure element   | rev. β             | custom/bulk  |
-| A71CH | NXP A71CH secure element             | rev. β             | custom/bulk  |
+| ATECC | Microchip ATECC608A secure element   | USB rev. β         | EOL          |
+| A71CH | NXP A71CH secure element             | USB rev. β         | EOL          |
 | RPMB  | Replay protected memory block        | all                | retail       |
 
 ## High Assurance Boot (HABv4)
@@ -106,17 +106,13 @@ found in WithSecure own [GoTEE](https://github.com/usbarmory/GoTEE) framework.
 
 # External secure elements
 
-On γ revisions the [NXP SE050](https://www.nxp.com/products/security-and-authentication/authentication/edgelock-se050-plug-trust-secure-element-family-enhanced-iot-security-with-maximum-flexibility:SE050)
+The [NXP SE050](https://www.nxp.com/products/security-and-authentication/authentication/edgelock-se050-plug-trust-secure-element-family-enhanced-iot-security-with-maximum-flexibility:SE050)
 features hardware acceleration for elliptic-curve and AES cryptography as well as providing
 hardware based key storage.
 
-On β revisions the [Microchip ATECC608A](https://www.microchip.com/wwwproducts/en/ATECC608A) and
-[NXP AT71CH](https://www.nxp.com/products/identification-and-security/authentication/plug-and-trust-the-fast-easy-way-to-deploy-secure-iot-connections:A71CH)
-feature hardware acceleration for elliptic-curve cryptography as well as
-providing hardware based key storage. The ATECC608A also features symmetric AES-128-GCM encryption.
-
-The updated [Microchip ATECC608B](https://www.microchip.com/wwwproducts/en/ATECC608B) can be
-included on custom/bulk γ revision orders.
+The [Microchip ATECC608B](https://www.microchip.com/wwwproducts/en/ATECC608B)
+features hardware acceleration for elliptic-curve cryptography, symmetric
+AES-128-GCM encryption and provides hardware based key storage.
 
 All external secure elements provide high-endurance monotonic counters,
 useful for external verification of firmware downgrade/rollback attacks.

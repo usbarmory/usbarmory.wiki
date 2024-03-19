@@ -48,7 +48,7 @@ The following sections provide information specific to each USB armory model.
 * Specifications
   * RAM: 512 MB or 1 GB DDR3
   * Internal storage: 16 GB eMMC
-  * Secure elements: NXP SE050, Microchip ATECC608A
+  * Secure elements: NXP SE050, Microchip ATECC608B
   * [LAN model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN):
     * SoC: NXP i.MX6UL/i.MX6ULL ARM® Cortex™-A7 528/900 MHz
     * Ethernet: 10/100-Mbps with IEEE 802.3af Power over Ethernet
