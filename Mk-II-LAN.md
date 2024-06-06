@@ -96,7 +96,10 @@ space support for communicating with the Mk II internal peripherals.
 
 * The [TamaGo](https://github.com/usbarmory/tamago) framework has been used to create
 the following USB armory Mk II applications:
-  * [GoKey](https://github.com/usbarmory/GoKey) - OpenPGP/U2F smartcard.
-  * [GoTEE](https://github.com/usbarmory/GoTEE) - Trusted Execution Environment w/ TrustZone.
-  * [armory-drive](https://github.com/usbarmory/armory-drive) - USB encrypted drive.
-  * [armory-boot](https://github.com/usbarmory/armory-boot) - secure primary boot loader.
+  * [GoKey](https://github.com/usbarmory/GoKey) - OpenPGP/U2F smartcard
+  * [GoTEE](https://github.com/usbarmory/GoTEE) - Trusted Execution Environment w/ TrustZone
+  * [ArmoredWitness](https://github.com/transparency-dev/armored-witness) - cross-ecosystem witness network
+  * [armory-drive](https://github.com/usbarmory/armory-drive) - USB encrypted drive
+  * [armory-ums](https://github.com/usbarmory/armory-ums) - USB Mass Storage firmware
+  * [armory-boot](https://github.com/usbarmory/armory-boot) - secure primary boot loader
+  * [tamago-example](https://github.com/usbarmory/tamago-example) - TamaGo example application

@@ -80,6 +80,7 @@ The following sections provide information specific to each USB armory model.
   * USB encrypted drive: [armory-drive](https://github.com/usbarmory/armory-drive)
   * OpenPGP/U2F smartcard: [GoKey](https://github.com/usbarmory/GoKey)
   * Trusted Execution Environment w/ TrustZone: [GoTEE](https://github.com/usbarmory/GoTEE)
+  * Transparency Witness Network: [ArmoredWitness](https://github.com/transparency-dev/armored-witness)
   * USB Mass Storage interfacing: [armory-ums](https://github.com/usbarmory/armory-ums)  
   * Secure primary boot loader: [armory-boot](https://github.com/usbarmory/armory-boot)
   * Example application: [tamago-example](https://github.com/usbarmory/tamago-example)

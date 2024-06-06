@@ -15,6 +15,13 @@ towards implementing such application ideas and any other interesting USB armory
 See also [Host communication](https://github.com/usbarmory/usbarmory/wiki/Host-communication)
 for interfacing options.
 
+### Advanced Cryptography
+
+The [ArmoredWitness](https://github.com/transparency-dev/armored-witness)
+project is intended to kick-start a cross-ecosystem witness network, providing
+split-view attack prevention to a growing set of transparency-enabled
+ecosystems.
+
 ### Smartcard
 
 The [GoKey](https://github.com/usbarmory/GoKey) unikernel implements a USB smartcard in pure Go with support for
