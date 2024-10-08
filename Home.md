@@ -110,7 +110,8 @@ The following sections provide information specific to each USB armory model.
 * Cryptography co-processor driver: [SCCv2](https://github.com/usbarmory/mxc-scc2) (i.MX53)
 * [Errata](https://github.com/usbarmory/usbarmory/wiki/Errata-(Mk-I))
 
-> :warning: the USB armory Mk I reached End-of-life (EOL) and is no longer available.
+> [!NOTE]
+> The USB armory Mk I reached End-of-life (EOL) and is no longer available.
 
 # How to Contribute
 
