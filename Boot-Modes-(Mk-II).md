@@ -14,7 +14,8 @@ match the position of the storage media components:
 
 ![Mk II boot switch](images/armory-mark-two-boot-switch.png)
 
-> :warning: the switch has a small orange plastic film on top of it, you can slide the switch
+> [!NOTE]
+> The switch has a small orange plastic film on top of it, you can slide the switch
 > with the plastic in place or you can also peel the film away.
 
 # Fallback
@@ -37,9 +38,10 @@ On the USB armory Mk II LAN model there is no external microSD slot, therefore
 the right switch position (which is labeled `USB` instead of `uSD`) and fall
 back mechanisms both set USB SDP mode.
 
-:warning: on LAN models boot modes affects
-[power supply options](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN#power-supply) and
-[USB port role](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN#usb).
+> [!WARNING]
+> On LAN models boot modes affects
+> [power supply options](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN#power-supply) and
+> [USB port role](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN#usb).
 
 # Serial Download Protocol (SDP)
 
