@@ -36,12 +36,13 @@ recommended to mitigate it by blowing the `SDP_DISABLE` fuse. Alternatively, on 
 
 ## Disclaimer
 
-> :warning: :lock: enabling secure boot functionality on the USB armory SoC, unlike
-similar features on modern PCs, is an **irreversible** action that
-**permanently** fuses verification keys hashes on the device. This means that
-any errors in the process or loss of the signing PKI will result in a
-**bricked** device incapable of executing unsigned code. This is a security
-feature, not a bug.
+> [!WARNING]
+> :lock: enabling secure boot functionality on the USB armory SoC, unlike
+> similar features on modern PCs, is an **irreversible** action that
+> **permanently** fuses verification keys hashes on the device. This means that
+> any errors in the process or loss of the signing PKI will result in a
+> **bricked** device incapable of executing unsigned code. This is a security
+> feature, not a bug.
 
 The activation and use of the secure boot functionality is therefore **at your
 own risk** and must be approached with care.
@@ -141,7 +142,8 @@ habtool \
 
 The SHA256 hash is created and can be inspected as follows:
 
-> :warning: the `aabbccdd..eeffaabb` value is just an an example, your hash will
+> [!WARNING]
+> The `aabbccdd..eeffaabb` value is just an an example, your hash will
 > differ.
 
 ```
@@ -229,7 +231,8 @@ The SRK hash itself is located in registers ranging from `OCOTP_SRK0` to `OCOTP_
 
 The SRK hash generated earlier can be fused as follows (*note*: mind the warning on dummy value):
 
-> :warning: the `aabbccdd..eeffaabb` value is just an an example, your hash will
+> [!WARNING]
+> The `aabbccdd..eeffaabb` value is just an an example, your hash will
 > differ and should replace the dummy value in the following commands.
 
 ```
@@ -266,7 +269,8 @@ crucible -s -m IMX6UL -r 1 -b 2 read SRK_LOCK
 Only if you are confident that you can correctly generate signed bootloader
 images, the SoC can be placed in Closed Security Configuration.
 
-> :warning: enabling secure boot functionality on the USB armory SoC, unlike
+> [!WARNING]
+> Enabling secure boot functionality on the USB armory SoC, unlike
 > similar features on modern PCs, is an **irreversible** action that
 > **permanently** fuses verification keys hashes on the device. This means that
 > any errors in the process or loss of the signing PKI will result in a
