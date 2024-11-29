@@ -78,7 +78,7 @@ The following sections provide information specific to each USB armory model.
 
 ## [TamaGo](https://github.com/usbarmory/tamago) - pure Go bare metal unikernels
   * USB encrypted drive: [armory-drive](https://github.com/usbarmory/armory-drive)
-  * OpenPGP/U2F smartcard: [GoKey](https://github.com/usbarmory/GoKey)
+  * OpenPGP/U2F/age smartcard: [GoKey](https://github.com/usbarmory/GoKey)
   * Trusted Execution Environment w/ TrustZone: [GoTEE](https://github.com/usbarmory/GoTEE)
   * Transparency Witness Network: [ArmoredWitness](https://github.com/transparency-dev/armored-witness)
   * USB Mass Storage interfacing: [armory-ums](https://github.com/usbarmory/armory-ums)  
