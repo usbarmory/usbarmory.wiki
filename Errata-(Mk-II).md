@@ -212,7 +212,7 @@ Bug: instability with specific Linux kernel versions (resolved on <= 4.19, >= 5.
 ----------------------------------------------------------------------------------
 
 The following commit introduces CPU/memory instability (kernel versions > 4.9):
-  http://archive.lwn.net:8080/devicetree/1535701998-20443-2-git-send-email-Anson.Huang@nxp.com/t/#m37a316952c72a0b8d2ae16e7d0720a498048409c
+  [[2/7] clk: imx6ul: add mmdc1 ipg clock](https://patchwork.kernel.org/project/linux-arm-kernel/patch/1535701998-20443-3-git-send-email-Anson.Huang@nxp.com/#22273341)
 
 It is not clear why P1 IPG clock is required on i.MX6UL MMDC block as the
 reference manual does not reference it.
