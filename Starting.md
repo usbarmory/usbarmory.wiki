@@ -17,15 +17,15 @@ loads, mind its temperature while handling it.
 ## Terms of Use
 
 The following Terms of Use apply to USB armory boards manufactured by Inverse
-Path and/or F-Secure and/or WithSecure and sold directly or through one of its
-resellers.
+Path and/or F-Secure and/or WithSecure and/or Reversec and sold directly or
+through one of its resellers.
 
 IMPORTANT – BEFORE INSTALLING OR USING USB ARMORY BOARDS MANUFACTURED BY
-INVERSE PATH AND/OR F-SECURE AND/OR WITHSECURE, CAREFULLY READ THE BELOW TERMS
-OF USE (”TERMS”). BY OPTING TO ACCEPT, BY INSTALLING OR USING THE USB ARMORY
-YOU (EITHER AN INDIVIDUAL OR AN ENTITY) WARRANT THAT YOU HAVE READ THESE TERMS,
-UNDERSTAND THEM AND AGREE TO BE LEGALLY BOUND BY THEM. IF YOU DO NOT AGREE TO
-ALL OF THE TERMS, DO NOT INSTALL OR USE THE USB ARMORY.
+INVERSE PATH AND/OR F-SECURE AND/OR WITHSECURE AND/OR REVERSEC, CAREFULLY READ
+THE BELOW TERMS OF USE (”TERMS”). BY OPTING TO ACCEPT, BY INSTALLING OR USING
+THE USB ARMORY YOU (EITHER AN INDIVIDUAL OR AN ENTITY) WARRANT THAT YOU HAVE
+READ THESE TERMS, UNDERSTAND THEM AND AGREE TO BE LEGALLY BOUND BY THEM. IF YOU
+DO NOT AGREE TO ALL OF THE TERMS, DO NOT INSTALL OR USE THE USB ARMORY.
 
 * [Terms of Use](https://github.com/usbarmory/usbarmory/wiki/Terms-of-Use)
 * [Compliance information](https://github.com/usbarmory/usbarmory/wiki/Compliance-information)
