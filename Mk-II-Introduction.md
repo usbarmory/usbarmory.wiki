@@ -1,5 +1,5 @@
-The USB armory from [WithSecure Foundry](https://foundry.withsecure.com) is an open
-source hardware design, implementing a compact secure computer.
+The USB armory is an open source hardware design, implementing a compact secure
+computer.
 
 The USB armory Mk II is the successor of the previous [Mk I](https://github.com/usbarmory/usbarmory/wiki#usb-armory-mk-i) model.
 

@@ -2,8 +2,8 @@ Welcome to the USB armory wiki.
 
 ![USB armory Mk II](images/armory-mark-two-enclosure.jpg)
 
-The USB armory from [WithSecure Foundry](https://foundry.withsecure.com) is an open
-source hardware design, implementing a compact secure computer.
+The USB armory is an open source hardware design, implementing a compact secure
+computer.
 
 # Purchasing
 
