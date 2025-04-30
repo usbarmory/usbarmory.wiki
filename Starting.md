@@ -73,4 +73,4 @@ or information available on the [main project page](https://www.withsecure.com/e
 ## Support
 
 If you think anything is missing or require further support please email us at
-usbarmory@withsecure.com.
+usbarmory@inversepath.com.

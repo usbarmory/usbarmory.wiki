@@ -17,7 +17,7 @@ Standard parts can be purchased at the following resellers:
 * [HackmoD](https://www.hackmod.de/p/usb-armory-stick-mark-2)
 
 Additionally [WithSecure Foundry](https://foundry.withsecure.com) accepts
-standard and custom orders, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@withsecure.com.
+standard and custom orders, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@inversepath.com.
 
 Custom/bulk orders
 ------------------
@@ -37,7 +37,7 @@ Custom/bulk orders
 ¹ [Security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)): [HAB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#high-assurance-boot-habv4), [CAAM](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#cryptographic-accelerator-and-assurance-module-caam---imx6ul) (UL), [RNGB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#random-number-generator-rngb---imx6ulz) (ULZ/ULL), [DCP](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#data-co-processor-dcp---imx6ulz) (ULZ/ULL), [SNVS](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#secure-non-volatile-storage-snvs), [TZ](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#arm-trustzone), [RPMB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#emmc-replay-protected-memory-blocks-rpmb), [ATECC608B](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements), [SE050](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements)  
 
 [WithSecure Foundry](https://foundry.withsecure.com) accepts
-standard and custom orders, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@withsecure.com.
+standard and custom orders, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@inversepath.com.
 
 End-of-life (EOL)
 -----------------

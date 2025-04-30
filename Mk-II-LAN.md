@@ -9,7 +9,7 @@ See [Ordering information](https://github.com/usbarmory/usbarmory/wiki/Ordering-
 for USB armory Mk II variants, accessories and purchase options.
 
 The LAN model is currently only available for custom/bulk orders which can be placed directly by contacting
-usbarmory@withsecure.com.
+usbarmory@inversepath.com.
 
 ## System-on-Chip
 

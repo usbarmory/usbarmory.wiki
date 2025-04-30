@@ -17,7 +17,7 @@ The USB armory Mk II can be purchased at the following resellers:
   * [HackmoD](https://www.hackmod.de/p/usb-armory-stick-mark-2)
 
 Custom/bulk order inquiries can be placed directly by contacting
-usbarmory@withsecure.com.
+usbarmory@inversepath.com.
 
 # Documentation
 
@@ -125,7 +125,7 @@ A discussion group is available on [Google Groups](https://groups.google.com/d/f
 # Support
 
 If you think anything is missing on this wiki, or require further support,
-please email us at usbarmory@withsecure.com.
+please email us at usbarmory@inversepath.com.
 
 # License
 
