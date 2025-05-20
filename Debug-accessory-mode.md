@@ -34,7 +34,7 @@ Specification](https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.
 ## Serial console
 
 The serial console (UART2) can be accessed using a USB-C plug breakout board
-and a USB to 3.3 TTL serial cable with the following configuration:
+and a USB to 3.3 TTL serial cable with the following configuration.
 
 |  PIN   | Config          |
 |:-------|-----------------|
