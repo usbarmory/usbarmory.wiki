@@ -4,11 +4,6 @@ connector, the USB armory Mk II design leverages on this to break out UART,
 SPI, I²C, CAN (pre-transceiver), GPIOs connections to/from its application
 processor.
 
-## Debug accessory board
-
-The [USB armory Mk II debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory)
-board provides easy access to debug I/Os as well as probe-less GPIO and UART (e.g. serial console) access.
-
 ## USB armory Mk II debug I/Os
 
 Once the receptacle Type-C controller FUSB303 (U9) detects the presence of a
@@ -50,3 +45,10 @@ and a USB to 3.3 TTL serial cable with the following configuration.
 | A1     | GND             |
 
 ![Debug accessory mode](images/armory-mark-two-debug-accessory-mode.png)
+
+## Debug accessory board
+
+The [USB armory Mk II debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory)
+board provides easy access to debug I/Os as well as probe-less GPIO and UART (e.g. serial console) access.
+
+![Mk II debug accessory](https://github.com/usbarmory/usbarmory/wiki/images/armory-mark-two-debug-accessory.png)
