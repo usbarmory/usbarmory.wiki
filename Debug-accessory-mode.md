@@ -29,7 +29,7 @@ table.
 
 To enter the debug accessory mode the CC1 and CC2 lines need to be pulled-up
 via 56 kOhm resistors as described in the [USB Type-C Cable and Connector
-Specification](https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf)
+Specification](https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf).
 
 ## Serial console
 
