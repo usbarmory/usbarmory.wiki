@@ -44,6 +44,8 @@ and a USB to 3.3 TTL serial cable with the following configuration.
 | A4     | 5V              |
 | A1     | GND             |
 
+![Debug accessory mode](images/armory-mark-two-debug-accessory-mode.png)
+
 ## USB armory Mk II Debug accessory
 
 Alternatively an FTDI based [debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory)
