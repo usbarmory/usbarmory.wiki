@@ -46,6 +46,6 @@ and a USB to 3.3 TTL serial cable with the following configuration.
 
 ## USB armory Mk II Debug accessory
 
-Alternatively a FTDI based [debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory)
+Alternatively an FTDI based [debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory)
 is available.
 
