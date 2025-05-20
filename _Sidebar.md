@@ -21,7 +21,7 @@
   * [Internal Boot ROM](https://github.com/usbarmory/usbarmory/wiki/Internal-Boot-ROM-(Mk-II))
   * [Enclosures](https://github.com/usbarmory/usbarmory/wiki/Enclosures-(Mk-II))
   * [JTAG](https://github.com/usbarmory/usbarmory/wiki/JTAG-(Mk-II))
-  * [Debug accessory](https://github.com/usbarmory/usbarmory/tree/master/hardware/mark-two-debug-accessory)
+  * [Debug accessory mode](https://github.com/usbarmory/usbarmory/wiki/Debug-accessory-mode.md)
   * [Boot modes](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II))
   * [Bluetooth](https://github.com/usbarmory/usbarmory/wiki/Bluetooth)
   * [I²C](https://github.com/usbarmory/usbarmory/wiki/I²C-(Mk-II))
