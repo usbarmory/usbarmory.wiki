@@ -124,3 +124,7 @@ encrypted sessions for host communication.
 
 The eMMC RPMB features allows replay protected authenticated access to flash
 memory partition areas, using a shared secret between the host and the eMMC.
+
+The RPMB driver is included and operational in modern Linux kernels
+(through [mmc-utils](https://docs.kernel.org/driver-api/mmc/mmc-tools.html))
+and also available as TamaGo [rpmb](https://github.com/usbarmory/rpmb) package.
