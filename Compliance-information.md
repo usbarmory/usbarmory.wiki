@@ -217,7 +217,7 @@ precautions:
 * AC inputs: USB Type-C plug - IN 5 Vdc 3 A, USB Type-C receptacle: I/O 5 Vdc 1.5 A MAX
 * DC inputs: IEEE 802.3af PoE - IN 52 Vdc 1.5 W
 * Operating temperature: -20°C to +70°C
-* Operating humidity: 25%-75% HR
+* Operating humidity: 25% to 75% HR
 * Disconnect the product from the electrical supply and replace the part or contact the seller in the following cases:
   * The power plug is damaged.
   * The product has been exposed to water.
