@@ -7,7 +7,7 @@ The USB armory is a compact USB or PoE powered Single Board Computer focused,
 but not limited to, security applications thanks to its capabilities and unique
 form factor.
 
-The features of the USB armory System-on-a-Chip (SoC), security elements and
+The features of the USB armory System-on-a-Chip (SoC), security elements, and
 available software empower developers and users with a fully customizable
 trusted device for innovative applications.
 
