@@ -58,7 +58,7 @@ The following sections provide information specific to each USB armory model.
     * External storage: microSD slot
     * Bluetooth module: u-blox ANNA-B112 BLE
     * USB 2.0 over USB-C: DRP receptacle + UFP plug
-* [Datasheet](https://github.com/usbarmory/usbarmory/wiki/Datasheet-(Mk-II))
+* [Datasheet](https://github.com/usbarmory/usbarmory/wiki/Datasheet-(Mk-II).md)
 * Bill of materials: [LAN β](https://usbarmory.github.io/BOM/usbarmory-mark-two-lan.html), [USB γ](https://usbarmory.github.io/BOM/usbarmory-mark-two.html), [USB β](https://usbarmory.github.io/BOM/usbarmory-mark-two-beta.html)
 * [Security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II))
 * [Secure boot](https://github.com/usbarmory/usbarmory/wiki/Secure-boot-(Mk-II))

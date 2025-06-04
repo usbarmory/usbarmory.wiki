@@ -10,7 +10,7 @@
   * [Support](https://github.com/usbarmory/usbarmory/wiki#support)
 
 * USB armory Mk II
-  * [Datasheet](https://github.com/usbarmory/usbarmory/wiki/Datasheet-(Mk-II))
+  * [Datasheet](https://github.com/usbarmory/usbarmory/wiki/Datasheet-(Mk-II).md)
   * [USB model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-Introduction)
   * [LAN model](https://github.com/usbarmory/usbarmory/wiki/Mk-II-LAN)
   * Bill of materials: [LAN](https://usbarmory.github.io/BOM/usbarmory-mark-two-lan.html), [USB](https://usbarmory.github.io/BOM/usbarmory-mark-two.html)
