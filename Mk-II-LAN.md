@@ -8,7 +8,7 @@ computer.
 See [Ordering information](https://github.com/usbarmory/usbarmory/wiki/Ordering-information)
 for USB armory Mk II variants, accessories and purchase options.
 
-The LAN model is currently only available for custom/bulk orders which can be placed directly by contacting
+The LAN model is available for custom/bulk orders which can be placed directly by contacting
 usbarmory@inversepath.com.
 
 ## System-on-Chip
@@ -67,7 +67,10 @@ slide switch allows selection of the boot mode (USB vs eMMC).
 
 ## Software
 
-* A wide variety of Linux distributions is [available](https://github.com/usbarmory/usbarmory/wiki/Available-images), the main one supported by WithSecure is a [Debian image](https://github.com/usbarmory/usbarmory-debian-base_image).
+* A wide variety of Linux distributions is
+[available](https://github.com/usbarmory/usbarmory/wiki/Available-images),
+the main one supported by maintainers is a
+[Debian image](https://github.com/usbarmory/usbarmory-debian-base_image).
 
 * The [TamaGo](https://github.com/usbarmory/tamago) bare metal Go compiler
 includes [imx6 drivers](https://github.com/usbarmory/tamago/tree/master/soc/nxp/imx6ul)

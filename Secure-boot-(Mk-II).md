@@ -214,6 +214,11 @@ implement OTP fuses read and write commands.
 The crucible tool is meant to be executed on the USB armory Mk II itself, on a
 running Linux instance with the `nvmem-imx-ocotp` kernel module loaded.
 
+> [!NOTE]
+> Alternatively see _Libraries_ for information on fusing within a
+> [TamaGo](https://github.com/usbarmory/tamago) bare metal unikernel rather
+> than within Linux.
+
 The SRK hash itself is located in registers ranging from `OCOTP_SRK0` to `OCOTP_SRK7`:
 
 ```
@@ -386,11 +391,35 @@ crucible -m IMX6UL -r 1 -b 2 -e big blow OCOTP_SRK_REVOKE 0b100
 
 The following Go packages are provided to aid programmatic integration:
 
-* Package [hab](https://pkg.go.dev/github.com/usbarmory/crucible/hab) provides support functions for NXP HABv4 Secure Boot provisioning and executable signing.
+* Package [hab](https://pkg.go.dev/github.com/usbarmory/crucible/hab) provides
+  support functions for NXP HABv4 Secure Boot provisioning and executable
+  signing.
 
-* Package [otp](https://pkg.go.dev/github.com/usbarmory/crucible/otp) provides support for One-Time-Programmable (OTP) fuses read and write operations.
+* Package [otp](https://pkg.go.dev/github.com/usbarmory/crucible/otp) provides
+  support for One-Time-Programmable (OTP) fuses read and write operations.
 
-* Package [ocotp](https://pkg.go.dev/github.com/usbarmory/tamago/soc/nxp/ocotp) implements a driver for the NXP On-Chip OTP Controller (OCOTP_CTRL) to interface with on-chip fuses, including write operation. This package is only meant to be used with `GOOS=tamago GOARCH=arm` as supported by the [TamaGo framework](https://github.com/usbarmory/tamago).
+* Package [ocotp](https://pkg.go.dev/github.com/usbarmory/tamago/soc/nxp/ocotp)
+  implements a driver for the NXP On-Chip OTP Controller (OCOTP_CTRL) to
+  interface with on-chip fuses, including write operation. This package is only
+  meant to be used with `GOOS=tamago GOARCH=arm` as supported by the
+  [TamaGo framework](https://github.com/usbarmory/tamago), the
+  [tamago-example](https://github.com/usbarmory/tamago-example) unikernel
+  features an `hab` command that allows SRK table hash fusing:
+
+```
+> hab aabbccddeeffaabbccddeeffaabbccddeeffaabbccddeeffaabbccddeeffaabb
+Are you sure? (y/n) y
+fusing SRK_HASH bank:3 word:0 off:0 size:256 val:bbaaffeeddccbbaaffeeddccbbaaffeeddccbbaaffeeddccbbaaffeeddccbbaa
+fusing SRK_LOCK bank:0 word:0 off:14 size:1 val:01
+fusing SEC_CONFIG bank:0 word:6 off:0 size:2 val:03
+fusing DIR_BT_DIS bank:0 word:6 off:3 size:1 val:01
+fusing SJC_DISABLE bank:0 word:6 off:20 size:1 val:01
+fusing JTAG_SMODE bank:0 word:6 off:22 size:2 val:03
+fusing JTAG_HEO bank:0 word:6 off:27 size:1 val:01
+fusing KTE bank:0 word:6 off:26 size:1 val:01
+fusing SDP_READ_DISABLE bank:0 word:6 off:18 size:1 val:01
+fusing UART_SERIAL_DOWNLOAD_DISABLE bank:0 word:7 off:4 size:1 val:01
+```
 
 ## External documentation
 

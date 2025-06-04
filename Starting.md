@@ -67,8 +67,7 @@ install a Linux distribution from a Linux computer:
 
 For additional information check the available pages on the rest of the
 [wiki](https://github.com/usbarmory/usbarmory/wiki), especially the
-[Frequently Asked Questions (FAQ)](https://github.com/usbarmory/usbarmory/wiki/Frequently-Asked-Questions-(FAQ)),
-or information available on the [main project page](https://www.withsecure.com/en/solutions/innovative-security-hardware/usb-armory).
+[Frequently Asked Questions (FAQ)](https://github.com/usbarmory/usbarmory/wiki/Frequently-Asked-Questions-(FAQ)).
 
 ## Support
 
