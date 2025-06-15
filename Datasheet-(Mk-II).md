@@ -105,7 +105,7 @@ PART NUMBERS
              │                             │ULL│ IMX6ULL 900 MHz │
              └ LAN ─ (UL|ULL) ─ (512M|1G)  │ULZ│ IMX6ULZ 900 MHz │
                                            │LAN│    LAN model    │
-                                           └─────────────────────┘
+                                           └───┴─────────────────┘
 
              ┌───────────────────────────┐ ┌─────────────────────┐
    Contact → │ usbarmory@inversepath.com │ │ UA-MKII-LAN-UL-512M │ ← Ref P/N
