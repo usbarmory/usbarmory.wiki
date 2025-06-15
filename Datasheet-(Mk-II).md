@@ -37,7 +37,7 @@ USB MODEL                                                        65 x 19 x 6 mm
 ───────────────────────────────────────────────────────────────────────────────
 
 ┌───┐                   ┌─ NXP i.MX6ULL 900 MHz          512 MB ─┐        ┌───┐
-│CPU├─ ARM® Cortex™-A7 ─┼─ NXP i.MX6ULZ 900 MHz                  ├─ DDR3 ─┤RAM│
+│CPU├─ ARM® Cortex™-A7 ─┘─ NXP i.MX6ULZ 900 MHz                  └─ DDR3 ─┤RAM│
 └───┘                   └─ NXP i.MX6UL  528 MHz            1 GB ─┘        └───┘
 
 
@@ -55,7 +55,7 @@ LAN MODEL                                                       80 x 19 x 17 mm
 ───────────────────────────────────────────────────────────────────────────────
 
 ┌───┐                   ┌─ NXP i.MX6ULL 900 MHz          512 MB ─┐        ┌───┐
-│CPU├─ ARM® Cortex™-A7 ─┤                                        ├─ DDR3 ─┤RAM│
+│CPU├─ ARM® Cortex™-A7 ─┘                                        └─ DDR3 ─┤RAM│
 └───┘                   └─ NXP i.MX6UL  528 MHz            1 GB ─┘        └───┘
 
 
