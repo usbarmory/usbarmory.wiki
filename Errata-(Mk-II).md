@@ -117,7 +117,7 @@ shown):
 crucible -m IMX6ULZ -r 0 -b 16 -e big blow UART_SERIAL_DOWNLOAD_DISABLE 1
 ```
 
-The OTP fuse is set on all units manufactured by F-Secure and WithSecure.
+The OTP fuse is set on all units manufactured by F-Secure/WithSecure/Reversec.
 
 Errata: charger detection issues
 --------------------------------
