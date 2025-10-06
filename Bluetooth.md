@@ -7,12 +7,12 @@ Bluetooth 5 and Bluetooth mesh.
 
 # Documentation
 
-  * [ANNA-B112 Datasheet](https://www.u-blox.com/sites/default/files/ANNA-B112_DataSheet_%28UBX-18011707%29.pdf)
-  * [ANNA-B112 Protocol Specification](https://www.u-blox.com/sites/default/files/Bootloader_ProtocolSpec_%28UBX-17065404%29.pdf)
-  * [ANNA-B112 System Integration Manual](https://www.u-blox.com/sites/default/files/ANNA-B112_SIM_%28UBX-18009821%29.pdf)
-  * [u-connect AT Commands Manual](https://www.u-blox.com/sites/default/files/u-connect-ATCommands-Manual_%28UBX-14044127%29.pdf)
-  * [u-blox Extended Data Mode](https://www.u-blox.com/sites/default/files/ExtendedDataMode_ProtocolSpec_%28UBX-14044126%29.pdf)
-  * [u-blox Low Energy Serial Port Service](https://www.u-blox.com/sites/default/files/LowEnergySerialPortService_ProtocolSpec_%28UBX-16011192%29.pdf)
+  * [ANNA-B112 Datasheet](https://content.u-blox.com/sites/default/files/ANNA-B112_DataSheet_UBX-18011707.pdf)
+  * [ANNA-B112 Protocol Specification](https://content.u-blox.com/sites/default/files/u-connectXpress-Bootloader_ProtocolSpec_UBX-17065404.pdf?utm_content=UBX-17065404)
+  * [ANNA-B112 System Integration Manual](https://content.u-blox.com/sites/default/files/ANNA-B112_SIM_UBX-18009821.pdf?utm_content=UBX-18009821)
+  * [u-connect AT Commands Manual](https://content.u-blox.com/sites/default/files/u-connectXpress-ATCommands-Manual_UBX-14044127.pdf?utm_content=UBX-14044127)
+  * [u-blox Extended Data Mode](https://content.u-blox.com/sites/default/files/u-connectXpress-ExtendedDataMode_ProtocolSpec_UBX-14044126.pdf?utm_content=UBX-14044126)
+  * [u-blox Low Energy Serial Port Service](https://content.u-blox.com/sites/default/files/u-connectXpress-LowEnergySerialPortService_ProtocolSpec_UBX-16011192.pdf)
   * [u-blox resources](https://www.u-blox.com/en/product/anna-b112-module#tab-documentation-resources)
 
 # Mobile apps
