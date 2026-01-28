@@ -1,4 +1,4 @@
-### WithSECURE™ TERMS OF USE (April 2019)
+### USB ARMORY™ TERMS OF USE (April 2019)
 
 These Terms cover the USB armory Mark I and Mark II ("USB ARMORY").
 
