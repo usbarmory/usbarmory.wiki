@@ -7,8 +7,8 @@ region where the products are available for sale. Declarations of Conformity
 are kept on record and available upon request:
 
 Attn: USB armory compliance  
-Reversec Italy Srl
-Via Mazzini 33/a
+Reversec Italy Srl  
+Via Mazzini 33/a  
 34121 Trieste, Italy
 
 ## REACH and RoHS compliance declaration
