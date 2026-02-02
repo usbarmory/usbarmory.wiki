@@ -94,6 +94,11 @@ configurations.
 
 3. Set IPv4 configuration to Manual with IP Address 10.0.0.2, Netmask 255.255.255.0.
 
+> [!WARNING]
+> This procedure is known to fail on macOS due to driver incompatibilities, it might be required
+> to identify the relevant networking interface from a privileged terminal with `ifconfig -a` and
+> bring it up manually with `ifconfig enX 10.0.0.2/24 up`.
+
 ### With connection sharing
 
 The Internet Connection Sharing on macOS requires an IP range on a
