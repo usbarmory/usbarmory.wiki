@@ -14,13 +14,6 @@ The following table summarizes the list of available Linux distributions:
 | Mk I   | Kali Linux                                                                                                                              | [Offensive Security](https://www.offensive-security.com/) | [Kali Linux on USB armory Mk I](https://www.kali.org/docs/arm/usb-armory-mki/)                                                             |
 | Mk I   | Gentoo Linux                                                                                                                            | [sakaki](https://github.com/sakaki-)                      | [gentoo-on-armory](https://github.com/sakaki-/gentoo-on-armory)                                                                            |
 
-The following table summarizes the list of available pre-compiled application
-specific images:
-
-| Device | OS                                                                                                                                      | Author                                                    | Link                                                                                                                                       |
-|:-------|-----------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------:|
-| Mk II  | Debian 10 (Buster) w/ [GlobaLeaks](https://github.com/globaleaks/globaleaks-usbarmory-image)                                            | [GlobaLeaks](https://www.globaleaks.org/)                 | [USB armory GlobaLeaks image releases](https://github.com/globaleaks/globaleaks-usbarmory-image/releases)                                  |
-
 The following table summarizes the list of additional operating systems with
 USB armory support:
 

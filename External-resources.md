@@ -26,41 +26,23 @@
   * [HABv4 RVT Guidelines and Recommendations](https://www.nxp.com/docs/en/application-note/AN12263.pdf)
   * [i.MX Secure and Encrypted Boot using HABv4](https://gitlab.denx.de/u-boot/u-boot/blob/master/doc/imx/habv4/introduction_habv4.txt)
 
-### Projects
-
-* [GlobaLeaks](https://www.globaleaks.org/) maintains a [USB armory specific image](https://github.com/globaleaks/globaleaks-usbarmory-image)
-
 ### Contributions
 
-* [ckuethe](https://github.com/ckuethe) is contributing [scripts, configurations and much more](https://github.com/ckuethe/usbarmory) as well as additional [documentation](https://github.com/ckuethe/usbarmory/wiki)
-
-* [Collin Mulliner](https://github.com/crmulliner) repository [hidemulation](https://github.com/crmulliner/hidemulation) provides HID emulation helpers to support composite CDC Ethernet and HID gadget.
-
 * [Quentin Young](http://qlyoung.net) repository [armory keyboard](https://github.com/qlyoung/armory-keyboard) provides HID keyboard emulation utilities with partial DuckyScript compatibility.
-
-* [Rudd-O](https://github.com/Rudd-O) repository [usbarmory-debian-imagebuilder](https://github.com/Rudd-O/usbarmory-debian-imagebuilder) provides an alternative creation script for Debian images
-
-* [Yann GUIBET](https://github.com/yann2192) published a helpful [guide](https://gist.github.com/yann2192/f989143c86567237460e) on setting up full disk encryption with Arch Linux
-
-* [Carl Smith](https://twitter.com/base16io) published a [guide](http://base16.io/?p=124) on Linux kernel module compilation
-
-* [Christopher](https://yawnbox.com/index.php/about) published a [guide](https://yawnbox.com/index.php/2015/12/02/configuring-a-usb-armory-as-a-reverse-ssh-server-via-tor-hidden-service/) on configuring the USB armory as a reverse SSH server via Tor hidden service.
-
-* [Julien Desfossez](https://github.com/jdesfossez) published a [guide](https://github.com/jdesfossez/usbarmory/wiki/Preparing-a-Ubuntu-FDE-microSD-image) on manually preparing a Ubuntu image for the USB armory with a full disk encryption and signed boot image.
-
-* [Vince Cali](https://twitter.com/0x56) [ported](https://github.com/darwin-on-arm/xnu/commit/410a687039bbbd35b703e1ead996080fae51a887) Darwin on the USB armory, a detailed writeup with build instruction is available [here](http://embeddedideation.com/2016/02/08/darwin-on-armory/).
-
-* [ftorn](https://github.com/ftorn) repository [Docker for usbarmory](https://github.com/ftorn/usbarmory) provides Dockerfile configurations for automatic creation of several application images (e.g. Tor Anonymizing Middlebox, Electrum Bitcoin wallet images).
 
 * Andrea Covello of [scip AG](https://www.scip.ch/en/?) published two excellent tutorials on setting up INTERLOCK on the USB armory: [part 1](https://www.scip.ch/en/?labs.20160811), [part 2](https://www.scip.ch/en/?labs.20160922)
 
 * Pedro Vilaca authored a USB armory based [USB sandbox](https://github.com/gdbinit/armorysandbox), described in this [article](https://sentinelone.com/blogs/armory-sandbox-building-usb-analyzer-usb-armory/)
 
-* [Georg](https://github.com/tuxlifan) provides a fork for our official [basic Debian image generation](https://github.com/usbarmory/usbarmory-debian-base_image) that allows [basic Devuan image generation](https://github.com/tuxlifan/usbarmory-devuan-base_image).
-
 * [Wincent Balin](https://github.com/wincentbalin) [contributed](https://gist.github.com/wincentbalin/83749d46ea5aadec6c3dcfd3ff672d21) a [mode switcher](https://ofdigitalwater.postach.io/post/mode-switcher-for-usb-armory) script.
 
 ### Papers, Articles
+
+* [CoKey: Fast Token-Based Cooperative Cryptography](https://publica-rest.fraunhofer.de/server/api/core/bitstreams/31773ece-80d0-426e-885d-dea3552ce026/content)
+
+* [Implementing a Persistent Key-Value Store in a Tamper-Resistant Device for SGX Enclave Applications](https://dl.acm.org/doi/pdf/10.1145/3725783.3764401)
+
+* [Timing Side-Channel Attacks on USB Devices Using eBPF](https://secloud.ing.unimore.it/shared/papers/ebpftimings_itasec24.pdf)
 
 * Jeroen van Kessel and Nick Petros Triantafyllidis authored a paper titled [USB Armory as an Offensive Attack Platform](contrib/USB Armory as an Offensive Attack Platform Jeroen_van_Kessel-and-Nick_Triantafyllidis.pdf), exploring implementation of DNS hijacking and traffic diversion attacks...BadUSB style.
 
