@@ -87,11 +87,11 @@ SECURITY FEATURES
          ├───────┼─────────────────────────────────────┼─────────────┤░░
          │ TZ    │ ARM® TrustZone®                     │ all         │░░
          ├───────┼─────────────────────────────────────┼─────────────┤░░
+         │ RPMB  │ Protected flash memory region       │ all         │░░
+         ├───────┼─────────────────────────────────────┼─────────────┤░░
          │ ATECC │ External cryptographic co-processor │ custom/bulk │░░
          ├───────┼─────────────────────────────────────┼─────────────┤░░
          │ SE050 │ External cryptographic co-processor │ all         │░░
-         ├───────┼─────────────────────────────────────┼─────────────┤░░
-         │ RPMB  │ Protected flash memory region       │ all         │░░
          └───────┴─────────────────────────────────────┴─────────────┘░░
           ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 
@@ -99,12 +99,12 @@ PART NUMBERS
 ───────────────────────────────────────────────────────────────────────────────
 
                                            ┌───┬─────────────────┐
-             ┌── (DA|ENC)                  │DA    Debug Accessory│
-             │                             │ENC   Enclosure (USB)│
-     UA-MKII─┼── (UL|ULL|ULZ) ─ (512M|1G)  │UL    IMX6UL  528 MHz│
-             │                             │ULL   IMX6ULL 900 MHz│
-             └ LAN ─ (UL|ULL) ─ (512M|1G)  │ULZ   IMX6ULZ 900 MHz│
-                                           │LAN      LAN model   │
+             ┌── (DA|ENC)                  │DA ├  Debug Accessory│
+             │                             │ENC├  Enclosure (USB)│
+     UA-MKII─┼── (UL|ULL|ULZ) ─ (512M|1G)  │UL ├  IMX6UL  528 MHz│
+             │                             │ULL├  IMX6ULL 900 MHz│
+             └ LAN ─ (UL|ULL) ─ (512M|1G)  │ULZ├  IMX6ULZ 900 MHz│
+                                           │LAN├     LAN model   │
                                            └───┴─────────────────┘
 
              ┌───────────────────────────┐ ┌─────────────────────┐

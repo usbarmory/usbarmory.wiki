@@ -14,7 +14,6 @@ The example device tree enables this SPI configuration on the pin header:
 |  6  | SS0          |
 |  7  | SS1          |
 
-
 ### SPI flash
 
 The example device tree binds a Micron M25P40 SPI flash on SS0 and exposes it

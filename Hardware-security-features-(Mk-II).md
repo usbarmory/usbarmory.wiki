@@ -24,12 +24,12 @@ only for [custom/bulk orders](https://github.com/usbarmory/usbarmory/wiki/Orderi
 | SNVS  | Secure Non-Volatile Storage          | all                | retail       |
 | BEE   | On-the-fly external RAM encryption   | i.MX6UL  (528 MHz) | custom/bulk  |
 | TZ    | ARM® TrustZone®                      | all                | retail       |
+| RPMB  | Replay protected memory block        | all                | retail       |
 | SE050 | NXP SE050 secure element             | USB rev. γ         | retail       |
 | SE050 | NXP SE050 secure element             | LAN rev. β         | custom/bulk  |
 | ATECC | Microchip ATECC608B secure element   | all                | custom/bulk  |
 | ATECC | Microchip ATECC608A secure element   | USB rev. β         | EOL          |
 | A71CH | NXP A71CH secure element             | USB rev. β         | EOL          |
-| RPMB  | Replay protected memory block        | all                | retail       |
 
 ## High Assurance Boot (HABv4)
 
