@@ -14,8 +14,8 @@ with revision "AB" or greater (mounted on all USB armory Mk II units)
 
 #### DCD and CSF tampering
 
-A vulnerability exists which allows [DCD and CSF
-tampering](https://research.nccgroup.com/2022/10/03/shining-new-light-on-an-old-rom-vulnerability/)
+A vulnerability exists which allows
+[DCD and CSF tampering](https://www.nccgroup.com/research/shining-new-light-on-an-old-rom-vulnerability-secure-boot-bypass-via-dcd-and-csf-tampering-on-nxp-imx-devices/)
 to bypass Secure Boot when the HABv4 API is used at runtime and without
 specific mitigations. This vulnerability has no impact on the USB armory
 standard bootloaders (U-Boot and armory-boot, which do not use the HABv4 API),
@@ -24,7 +24,7 @@ however care must be taken in custom configurations.
 #### SDP_READ_DISABLE fuse bypass (CVE-2022-45163)
 
 A vulnerability exists which allows
-[single DDR memory bit reads](https://research.nccgroup.com/2022/11/17/cve-2022-45163)
+[single DDR memory bit reads](https://www.nccgroup.com/research/technical-advisory-nxp-imx-sdp_read_disable-fuse-bypass-cve-2022-45163/)
 at each boot through the
 [USB SDP interface](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II)#serial-download-protocol-sdp).
 
