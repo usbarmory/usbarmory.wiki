@@ -2,7 +2,7 @@ Raw URL: https://github.com/usbarmory/usbarmory/wiki/Datasheet-(Mk-II).md
 
 ```
 USB ARMORY                                                            DATASHEET
-MK II                                                                  JUN 2025
+MK II                                                                  NOV 2026
 ═══════════════════════════════════════════════════════════════════════════════
 
 The USB armory is a compact USB or PoE powered Single Board Computer focused,
@@ -89,9 +89,9 @@ SECURITY FEATURES
          ├───────┼─────────────────────────────────────┼─────────────┤░░
          │ RPMB  │ Protected flash memory region       │ all         │░░
          ├───────┼─────────────────────────────────────┼─────────────┤░░
-         │ ATECC │ External cryptographic co-processor │ custom/bulk │░░
+         │ TRP01 │ TROPIC01 cryptographic coprocessor  │ all         │░░
          ├───────┼─────────────────────────────────────┼─────────────┤░░
-         │ SE050 │ External cryptographic co-processor │ all         │░░
+         │ SE050 │ NXP EdgeLock SE050 secure element   │ all         │░░
          └───────┴─────────────────────────────────────┴─────────────┘░░
           ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 

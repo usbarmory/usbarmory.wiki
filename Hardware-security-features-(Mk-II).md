@@ -15,21 +15,22 @@ The i.MX6UL variant features additional security properties, allowing external R
 encryption and a more complete internal cryptographic accelerator, is available
 only for [custom/bulk orders](https://github.com/usbarmory/usbarmory/wiki/Ordering-information#custombulk-orders).
 
-| Name  | Description                          | Models             | Availability |
-|-------|--------------------------------------|--------------------|--------------|
-| HABv4 | Secure Boot                          | all                | retail       |
-| RNGB  | TRNG                                 | i.MX6ULZ (900 MHz) | retail       |
-| DCP   | Cryptographic accelerator            | i.MX6ULZ (900 MHz) | retail       |
-| CAAM  | Cryptographic accelerator, TRNG      | i.MX6UL  (528 MHz) | custom/bulk  |
-| SNVS  | Secure Non-Volatile Storage          | all                | retail       |
-| BEE   | On-the-fly external RAM encryption   | i.MX6UL  (528 MHz) | custom/bulk  |
-| TZ    | ARM® TrustZone®                      | all                | retail       |
-| RPMB  | Replay protected memory block        | all                | retail       |
-| SE050 | NXP SE050 secure element             | USB rev. γ         | retail       |
-| SE050 | NXP SE050 secure element             | LAN rev. β         | custom/bulk  |
-| ATECC | Microchip ATECC608B secure element   | all                | custom/bulk  |
-| ATECC | Microchip ATECC608A secure element   | USB rev. β         | EOL          |
-| A71CH | NXP A71CH secure element             | USB rev. β         | EOL          |
+| Name  | Description                           | Models             | Availability |
+|-------|---------------------------------------|--------------------|--------------|
+| HABv4 | Secure Boot                           | all                | retail       |
+| RNGB  | TRNG                                  | i.MX6ULZ (900 MHz) | retail       |
+| DCP   | Cryptographic accelerator             | i.MX6ULZ (900 MHz) | retail       |
+| CAAM  | Cryptographic accelerator, TRNG       | i.MX6UL  (528 MHz) | custom/bulk  |
+| SNVS  | Secure Non-Volatile Storage           | all                | retail       |
+| BEE   | On-the-fly external RAM encryption    | i.MX6UL  (528 MHz) | custom/bulk  |
+| TZ    | ARM® TrustZone®                       | all                | retail       |
+| RPMB  | Replay protected memory block         | all                | retail       |
+| TRP01 | Tropic Square TROPIC01 secure element | USB rev. δ         | retail       |
+| SE050 | NXP SE050 secure element              | USB rev. δ         | retail       |
+| SE050 | NXP SE050 secure element              | LAN rev. β         | custom/bulk  |
+| ATECC | Microchip ATECC608C secure element    | USB rev. γ         | custom/bulk  |
+| ATECC | Microchip ATECC608C secure element    | LAN rev. β         | custom/bulk  |
+| A71CH | NXP A71CH secure element              | USB rev. β         | EOL          |
 
 ## High Assurance Boot (HABv4)
 
@@ -106,11 +107,12 @@ found in the [GoTEE](https://github.com/usbarmory/GoTEE) framework.
 
 # External secure elements
 
-The [NXP SE050](https://www.nxp.com/products/security-and-authentication/authentication/edgelock-se050-plug-trust-secure-element-family-enhanced-iot-security-with-maximum-flexibility:SE050)
-features hardware acceleration for elliptic-curve and AES cryptography as well as providing
-hardware based key storage.
+The [Tropic Square TROPIC01](https://www.tropicsquare.com/tropic01) and [NXP
+SE050](https://www.nxp.com/products/security-and-authentication/authentication/edgelock-se050-plug-trust-secure-element-family-enhanced-iot-security-with-maximum-flexibility:SE050)
+secure elements feature hardware acceleration for elliptic-curve and AES
+cryptography as well as providing hardware based key storage.
 
-The [Microchip ATECC608B](https://www.microchip.com/wwwproducts/en/ATECC608B)
+The [Microchip ATECC608C](https://www.microchip.com/wwwproducts/en/ATECC608C)
 features hardware acceleration for elliptic-curve cryptography, symmetric
 AES-128-GCM encryption and provides hardware based key storage.
 
