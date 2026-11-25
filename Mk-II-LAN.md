@@ -37,7 +37,7 @@ The USB armory Mk II LAN model can be powered either from Power over Ethernet
 configuration the USB port acts as a downstream facing port (DFP in host mode)
 and therefore **only isolated USB peripherals can be attached**.
 
-USB power can be supplied in both modes, but **when powering through USB, PoE must not be used**.
+USB power can be supplied in both modes, **when powering through USB PoE must not be used**.
 
 ## Communication interfaces
 
@@ -54,8 +54,8 @@ power up the board.
 
 The USB armory Mk II LAN features a single Type-C USB receptacle set to:
 
-* downstream facing port (DFP in host mode) in eMMC boot mode only, when powering through PoE
-* upstream facing port (UFP in device mode) in USB SDP or eMMC mode, when powering through USB
+* downstream facing port (DFP in host mode) in eMMC boot mode, power supply through PoE only
+* upstream facing port (UFP in device mode) in USB SDP mode, power supply through USB only
 
 > [!WARNING]
 > Only isolated USB peripherals can be attached in DFP / eMMC boot modes.
