@@ -54,11 +54,17 @@ power up the board.
 
 The USB armory Mk II LAN features a single Type-C USB receptacle set to:
 
-* downstream facing port (DFP in host mode) in eMMC boot mode, power supply through PoE only
+* downstream facing port (DFP in host mode) in eMMC boot mode, power supply through PoE or USB Type-C to Type-A adapter
 * upstream facing port (UFP in device mode) in USB SDP mode, power supply through USB only
 
 > [!WARNING]
-> Only isolated USB peripherals can be attached in DFP / eMMC boot modes.
+>
+> When powering eMMC boot mode using USB a Type-C to Type-A adapter must be
+> used, this is required as the board design does not allow USB Power Delivery
+> establishment in this configuration. Also in this case PoE must not be used.
+>
+> When using PoE only isolated USB peripherals can be attached to the Type-C
+> USB recaptacle port.
 
 ## Storage media
 
