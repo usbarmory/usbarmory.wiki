@@ -25,6 +25,7 @@
   * [Boot modes](https://github.com/usbarmory/usbarmory/wiki/Boot-Modes-(Mk-II))
   * [Bluetooth](https://github.com/usbarmory/usbarmory/wiki/Bluetooth)
   * [I²C](https://github.com/usbarmory/usbarmory/wiki/I²C-(Mk-II))
+  * [SPI](https://github.com/usbarmory/usbarmory/wiki/SPI-(Mk-II))
   * [armoryctl](https://github.com/usbarmory/armoryctl)
   * [Errata](https://github.com/usbarmory/usbarmory/wiki/Errata-(Mk-II))
 
