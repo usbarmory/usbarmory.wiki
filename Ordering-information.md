@@ -1,3 +1,6 @@
+Original manufacturing
+======================
+
 We accept standard and custom orders, in retail or bulk quantities, from
 companies/OEMs/resellers at usbarmory@inversepath.com.
 
@@ -15,7 +18,9 @@ Standard orders
 ² [Security features](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)): [HAB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#high-assurance-boot-habv4), [RNGB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#random-number-generator-rngb---imx6ulz), [DCP](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#data-co-processor-dcp---imx6ulz), [SNVS](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#secure-non-volatile-storage-snvs), [TZ](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#arm-trustzone), [RPMB](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#emmc-replay-protected-memory-blocks-rpmb)  
 ² [Secure elements](https://github.com/usbarmory/usbarmory/wiki/Hardware-security-features-(Mk-II)#external-secure-elements): TROPIC01 (δ), SE050 (δ,γ)
 
-Standard parts can be purchased at the following resellers:
+Standard parts manufactured by [Reversec](https://foundry.reversec.com/) can be
+purchased at the following resellers:
+
 * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
 * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
 * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
@@ -46,8 +51,17 @@ Enclosures
 | `UA-MKII-PET` | 2        | [Standard enclosure](https://github.com/usbarmory/usbarmory/wiki/Enclosures-(Mk-II)) for `UA-MKII-UL*-*` (rev. δ,γ,β) • customizable color |
 | `UA-MKII-ALU` | 1        | [Aluminium enclosure](images/armory-mark-two-enclosure-metal.jpg)                    for `UA-MKII-UL*-*` (rev. δ,γ,β) • customizable logo  |
 
+Manufacturing forks
+===================
+
+The following resellers carry manufacturing forks against the original design
+with parts or layout changes in relation to the original design held in this
+repository:
+
+* [3mdeb](https://github.com/3mdeb/usbarmory-3mdeb/)
+
 End-of-life (EOL)
------------------
+=================
 
 The following items are discontinued and no longer manufactured.
 
